@@ -2,211 +2,11 @@
   "__guid": "08258e3a-a2b2-461d-b655-4fecece117dd",
   "GameObjects": [
     {
-      "__guid": "74b6b2de-1d77-41bd-8975-44b6fc1fc60e",
-      "__version": 1,
-      "Flags": 0,
-      "Name": "Directional Light",
-      "Position": "0,0,200",
-      "Rotation": "-0.2459842,0.5938582,0.2931525,0.7077327",
-      "Scale": "1,1,1",
-      "Tags": "light_directional,light",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkInterpolation": true,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.DirectionalLight",
-          "__guid": "75929325-f4e3-4915-8917-eec434b36125",
-          "__enabled": true,
-          "FogMode": "Enabled",
-          "FogStrength": 1,
-          "LightColor": "0.91373,0.98039,1,1",
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "Shadows": true,
-          "SkyColor": "0,0,0,0"
-        }
-      ],
-      "Children": []
-    },
-    {
-      "__guid": "460e2d43-1f8a-4d19-b58a-f63b98fdbbf1",
-      "__version": 1,
-      "Flags": 0,
-      "Name": "Player",
-      "Position": "99.77678,3.108491,21.74699",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkInterpolation": true,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Checkers.SpacePlayer",
-          "__guid": "b1d5ef7a-4285-4a97-8269-d0d2e6ee74b1",
-          "__enabled": true,
-          "AngularDamping": 1,
-          "Body": {
-            "_type": "component",
-            "component_id": "19889991-8261-4513-8277-704eb366ba42",
-            "go": "460e2d43-1f8a-4d19-b58a-f63b98fdbbf1",
-            "component_type": "Rigidbody"
-          },
-          "Collider": {
-            "_type": "component",
-            "component_id": "dee5e164-1e5f-4a9f-b602-fbd994890cb3",
-            "go": "460e2d43-1f8a-4d19-b58a-f63b98fdbbf1",
-            "component_type": "SphereCollider"
-          },
-          "EyeAngles": "23.2752,182.8306,0",
-          "LinearDamping": 5,
-          "MoveSpeed": 1600,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "Radius": 4
-        },
-        {
-          "__type": "Sandbox.Rigidbody",
-          "__guid": "19889991-8261-4513-8277-704eb366ba42",
-          "__enabled": true,
-          "AngularDamping": 1,
-          "EnableImpactDamage": true,
-          "Gravity": false,
-          "GravityScale": 1,
-          "ImpactDamage": 0,
-          "LinearDamping": 5,
-          "Locking": {
-            "X": false,
-            "Y": false,
-            "Z": false,
-            "Pitch": false,
-            "Yaw": false,
-            "Roll": false
-          },
-          "MassCenterOverride": "0,0,0",
-          "MassOverride": 0,
-          "MinImpactDamageSpeed": 500,
-          "MotionEnabled": true,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OverrideMassCenter": false,
-          "RigidbodyFlags": 0,
-          "StartAsleep": false
-        },
-        {
-          "__type": "Sandbox.SphereCollider",
-          "__guid": "dee5e164-1e5f-4a9f-b602-fbd994890cb3",
-          "__enabled": true,
-          "Center": "0,0,0",
-          "ColliderFlags": 0,
-          "Elasticity": null,
-          "Friction": null,
-          "IsTrigger": false,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnObjectTriggerEnter": null,
-          "OnObjectTriggerExit": null,
-          "OnTriggerEnter": null,
-          "OnTriggerExit": null,
-          "Radius": 4,
-          "RollingResistance": null,
-          "Static": false,
-          "Surface": null,
-          "SurfaceVelocity": "0,0,0"
-        },
-        {
-          "__type": "Sandbox.WorldInput",
-          "__guid": "ac55ba18-3e45-4ebd-8bbe-985ecd1661f1",
-          "__enabled": true,
-          "LeftMouseAction": "Attack1",
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "RightMouseAction": "Attack2"
-        }
-      ],
-      "Children": [
-        {
-          "__guid": "d37cb870-2055-421c-8f30-ce3a66079779",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "Camera",
-          "Position": "0,0,0",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.CameraComponent",
-              "__guid": "c24bf2eb-1175-4bc4-acf2-b881741af85d",
-              "__enabled": true,
-              "BackgroundColor": "0.33333,0.46275,0.52157,1",
-              "ClearFlags": "All",
-              "EnablePostProcessing": true,
-              "FieldOfView": 60,
-              "FovAxis": "Horizontal",
-              "IsMainCamera": true,
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "Orthographic": false,
-              "OrthographicHeight": 1204,
-              "PostProcessAnchor": null,
-              "Priority": 1,
-              "RenderExcludeTags": "",
-              "RenderTags": "",
-              "RenderTexture": null,
-              "TargetEye": "None",
-              "Viewport": "0,0,1,1",
-              "ZFar": 10000,
-              "ZNear": 10
-            }
-          ],
-          "Children": []
-        }
-      ]
-    },
-    {
       "__guid": "f766ffb6-0f68-4d6e-a295-d37f0de01902",
       "__version": 1,
       "Flags": 0,
       "Name": "big_pokertable",
-      "Position": "-4.714394,-7.999974,-0.5077934",
+      "Position": "-4.714394,-7.999974,25.84228",
       "Rotation": "0.00000005960464,0.00000005960464,-0.7071067,0.7071067",
       "Scale": "1,1,1",
       "Tags": "gamepiece",
@@ -220,7 +20,7 @@
         {
           "__type": "Sandbox.SkinnedModelRenderer",
           "__guid": "71054f1a-3c67-475e-be1a-6b9474bb561c",
-          "__enabled": false,
+          "__enabled": true,
           "AnimationGraph": null,
           "BodyGroups": 18446744073709551615,
           "BoneMergeTarget": null,
@@ -264,7 +64,7 @@
         {
           "__type": "Sandbox.ModelCollider",
           "__guid": "7810b3da-af83-45ff-b038-244b6558b550",
-          "__enabled": false,
+          "__enabled": true,
           "ColliderFlags": 0,
           "Elasticity": null,
           "Friction": null,
@@ -328,7 +128,7 @@
       "Position": "-3.175922,-8.286615,55.70712",
       "Rotation": "0,0,0,1",
       "Scale": "0.15,0.15,0.02",
-      "Tags": "",
+      "Tags": "board",
       "Enabled": true,
       "NetworkMode": 2,
       "NetworkInterpolation": true,
@@ -478,20 +278,2429 @@
         },
         {
           "__type": "Checkers.Gridify",
-          "__guid": "56f828ae-0bc1-48d3-9836-3f3fae5c5abd",
+          "__guid": "b342b698-f9cc-44dc-80be-fd9ef2f8109b",
           "__enabled": true,
           "CellCount": "8,8",
           "HeightOffset": 0,
           "LerpSpeed": 5,
+          "Mesh": {
+            "_type": "component",
+            "component_id": "0db67ef3-b528-4bba-a040-010568583b05",
+            "go": "958f72ac-ee8c-408b-ac13-bb58e56075b3",
+            "component_type": "MeshComponent"
+          },
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
           "OnComponentFixedUpdate": null,
           "OnComponentStart": null,
           "OnComponentUpdate": null
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "9dcc2efd-38da-4a52-9ed5-95783d06eea9",
+          "__enabled": true,
+          "Center": "-1.002991,-0.5960236,6.340034",
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Scale": "258.3342,260.2689,129.9087",
+          "Static": false,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
         }
       ],
-      "Children": []
+      "Children": [
+        {
+          "__guid": "33fc8aa3-8a99-41b0-a466-ff3a0293e788",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Red Pieces",
+          "Position": "21.17281,55.2441,-2785.356",
+          "Rotation": "0,0,0,1",
+          "Scale": "6.666667,6.666667,50",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "63d5dead-1456-419e-adbf-f9a51a01b171",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "13.59677,-25.16338,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "63d5dead-1456-419e-adbf-f9a51a01b171",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "8374641a-25ba-4266-9467-0cb45a43a36c",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "51ba92d9-b5e9-4e66-96bc-8eda201fc69d",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "599539d6-3e49-44e3-aa4e-581414374c03"
+              }
+            },
+            {
+              "__guid": "d4d13468-048a-4d00-9a3d-5b079e28a7b3",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "13.59677,-15.51952,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "d4d13468-048a-4d00-9a3d-5b079e28a7b3",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "aa207c23-5444-4f03-b638-a0b576c7eb30",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "abe775eb-90ae-4895-8b18-12ac8c7756d3",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "6bb75e32-4a5f-4c13-a23a-723b789cf6b2"
+              }
+            },
+            {
+              "__guid": "3218297a-745e-43c1-b5a3-e81df57b7a64",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "8.804569,-20.34145,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "3218297a-745e-43c1-b5a3-e81df57b7a64",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "b4def283-3262-4419-89ce-ad33a936aa80",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "b78ab8a2-60e0-4c19-98da-666e1b571662",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "e1a7b125-bb70-4a54-9ada-60bbb6631117"
+              }
+            },
+            {
+              "__guid": "0dea90e9-b18a-4ef2-8203-e0ec80dca221",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "4.012373,-25.16338,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "0dea90e9-b18a-4ef2-8203-e0ec80dca221",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "4d358ec3-2f28-4029-8326-79fc14fdf389",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d3eacdc5-b92d-48cd-a4a0-2de478d8db7b",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "15ec1cb8-4012-4673-9044-fc87c9fe9fd2"
+              }
+            },
+            {
+              "__guid": "a0519c39-ab86-4933-97e3-6d364c97c0dd",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "4.012373,-15.51952,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "a0519c39-ab86-4933-97e3-6d364c97c0dd",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "7cb6b33d-62ec-4c7c-8f1d-a1dc871d56a3",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "a6051b9d-40ed-43a0-a4f6-649695c5acb7",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "6740d599-953a-4cf5-8ecd-c71622c2c27a"
+              }
+            },
+            {
+              "__guid": "f21e0880-12d1-489f-8749-90005ca01f23",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-0.7798243,-20.34145,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "f21e0880-12d1-489f-8749-90005ca01f23",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "35bfaa64-df39-4610-93dd-06428adfbf5d",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "179ac2bf-9b94-4bb3-95a7-ef815e140983",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "a1a964ec-e1d0-4bbc-951f-9d287c0a466a"
+              }
+            },
+            {
+              "__guid": "178d3c88-c212-4c1e-b6cb-057d3f0e9ed4",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-5.57202,-25.16338,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "178d3c88-c212-4c1e-b6cb-057d3f0e9ed4",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "fd422392-223d-47d1-8e39-60817478e8fe",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "e49176ff-2321-40cf-9032-433761b8415b",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "9c9b755f-0175-417b-8f88-278d2e3eed9e"
+              }
+            },
+            {
+              "__guid": "1a8e012b-158d-4332-b624-f1e02eeb586d",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-5.57202,-15.51952,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "1a8e012b-158d-4332-b624-f1e02eeb586d",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "c6fb95be-f6ac-41a1-8e4c-196e8e96dbeb",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "b1d69550-2aa2-42c9-857c-b5404924daf6",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "bcde775d-13b3-4861-826e-69170746ba9b"
+              }
+            },
+            {
+              "__guid": "74b3b493-f19d-4ff3-8e33-5ad46bfe1b06",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-10.36422,-20.34145,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "74b3b493-f19d-4ff3-8e33-5ad46bfe1b06",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "bd468f29-5072-4f1d-938a-042c3f5f2a84",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "721cf766-9785-400d-87b4-b7a76d467913",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "c3067366-13a1-45a4-9113-85dca9079bfc"
+              }
+            },
+            {
+              "__guid": "9f90dea3-a1ff-4be4-b4ca-64240438deef",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-15.15641,-25.16338,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "9f90dea3-a1ff-4be4-b4ca-64240438deef",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "f5cc22f2-0143-45f9-95e1-6b7dbddd9a59",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d2357d2b-d193-47ff-b89b-24995f69efca",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "3719e03f-c737-4bb2-ba8d-571814fc2031"
+              }
+            },
+            {
+              "__guid": "066e70d1-e9f1-48d1-b88c-f959166d9e4b",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-15.05663,-15.51952,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "066e70d1-e9f1-48d1-b88c-f959166d9e4b",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "57747258-b802-46d4-8f00-49dc19329839",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "658f03ed-cca3-416c-aede-a684a1614d86",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "5c5090c5-65c6-4939-8737-45aa28a95f87"
+              }
+            },
+            {
+              "__guid": "1e6cd848-44d2-4dbc-9b2d-01a7d66f0a73",
+              "__version": 1,
+              "__Prefab": "checkerplayer1.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-19.94861,-20.34145,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "1e6cd848-44d2-4dbc-9b2d-01a7d66f0a73",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "ab778789-627c-4198-950b-6e960c6d2c1c",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "0922afb8-0d63-4781-b9c5-121566419fe1",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "797cdd19-b33e-479a-8a1d-e8ebe1b43d8a"
+              }
+            }
+          ]
+        },
+        {
+          "__guid": "6350de5b-8c89-4aeb-aea2-61938564f8b2",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Brown Pieces",
+          "Position": "21.17281,55.2441,-2785.356",
+          "Rotation": "0,0,0,1",
+          "Scale": "6.666667,6.666667,50",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "73dba667-c3dd-4fa3-a3db-d8055f6af440",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-19.94861,-1.053716,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "73dba667-c3dd-4fa3-a3db-d8055f6af440",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "9688f8e0-4e5c-4c1c-8555-8eec6597dbb7",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "56404eeb-f9ac-4f46-aba0-9cb324612c88",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "6332fc82-bd25-41fd-a334-c37346343e50"
+              }
+            },
+            {
+              "__guid": "900b6d02-cd7e-42fe-a409-0a8d2e3f48fc",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-10.36422,-1.053716,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "900b6d02-cd7e-42fe-a409-0a8d2e3f48fc",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "fec9bd1e-3694-4f33-9ded-3c0a376a8371",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "fa34375c-0a8d-426b-9c39-4d04e452b059",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "694a6aff-c0fe-4cca-9cd8-1c6aa1ee7624"
+              }
+            },
+            {
+              "__guid": "1b1af10e-82c3-471a-a835-419c7247139a",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-0.7798243,-1.053716,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "1b1af10e-82c3-471a-a835-419c7247139a",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "6f9f34fb-8089-4c42-9023-3bb1a385b3d9",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "51aa44b4-4753-4af6-95b3-3a1ff2a198f0",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "53bdd191-d4d7-4c0b-82de-ff0769d95f18"
+              }
+            },
+            {
+              "__guid": "868c848e-3e36-4181-863e-c794939c63d1",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "8.804569,-1.053716,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "868c848e-3e36-4181-863e-c794939c63d1",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "8b6b35e1-e044-4461-8a3d-74136adde5d9",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d9129b2e-fc02-47c5-b73c-a87057de6d0e",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "9a05a1ef-185f-4a76-aa1d-1652665ac356"
+              }
+            },
+            {
+              "__guid": "1ed420e8-b3c8-41a9-a218-b1b5afb20546",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-19.94861,8.590153,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "1ed420e8-b3c8-41a9-a218-b1b5afb20546",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "28cec412-1402-4a81-bd17-147495ef34ad",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "e70204ef-c1a7-407c-9f6c-dcbcaa97ef0e",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "0725b4ee-fce0-4fed-ac3b-b98230cdf155"
+              }
+            },
+            {
+              "__guid": "7564d0b5-1c82-47c4-8fa3-d1e37b953bbe",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-10.36422,8.590153,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "7564d0b5-1c82-47c4-8fa3-d1e37b953bbe",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "7e6084f7-b759-4934-a43f-74dd681c6828",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "1b99e446-3229-4087-8a82-513fb05efa0b",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "6f1b696e-e26e-4303-9852-fdc065986c14"
+              }
+            },
+            {
+              "__guid": "8c8e0ac6-9e55-40c0-b164-e4ecab6ef148",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-0.7798243,8.590153,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "8c8e0ac6-9e55-40c0-b164-e4ecab6ef148",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "b32ecd59-8463-4f2a-a129-97a3b37a7be6",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "ecc2d563-f20e-497d-9fde-cddae8e630a8",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "7cadbe6b-dca3-4aee-bf63-ff4c94a11396"
+              }
+            },
+            {
+              "__guid": "a836ca0d-6232-4f3b-a049-f99970c47b3c",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "8.804569,8.590153,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "a836ca0d-6232-4f3b-a049-f99970c47b3c",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "b702391d-4361-4697-b635-2fde94c80bea",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "4e6c5751-40b3-4581-b692-d8356d0f72be",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "ce93a83e-463a-4bb9-a3c0-2b817cb6ef3f"
+              }
+            },
+            {
+              "__guid": "809b8661-183b-400b-83f5-18eba79a8a30",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-15.15641,3.768221,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "809b8661-183b-400b-83f5-18eba79a8a30",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "6fd1d6ff-6c88-44c2-a5d9-fbf517ffbc01",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "1e1f3037-882b-4e8a-b17c-8284e8170509",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "485c58ef-8782-4c1d-80ae-a73af501e394"
+              }
+            },
+            {
+              "__guid": "f8109e4d-b447-4afc-a668-7d415e6430ee",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-5.57202,3.768221,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "f8109e4d-b447-4afc-a668-7d415e6430ee",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "7bbcb65e-3198-4860-8f64-20210f50389d",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "35066f1d-353a-4371-be87-37ce399c8ea8",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "7866e78e-a7a7-4491-bb04-307d1b5aa03f"
+              }
+            },
+            {
+              "__guid": "a864da75-1e72-47ab-bed1-80e8f6e8d8d0",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "4.012373,3.768221,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "a864da75-1e72-47ab-bed1-80e8f6e8d8d0",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "db793673-aac8-45a2-94e0-f901766e0394",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d9ca1bca-a966-425c-9238-cb4e1548374f",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "e36e02cf-622b-4a77-b854-f0aff9b300df"
+              }
+            },
+            {
+              "__guid": "fae57f26-f196-4c2f-b0e2-2be7a7749c4e",
+              "__version": 1,
+              "__Prefab": "checkerplayer2.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Name",
+                    "Value": "checkerplayer2 (4)"
+                  },
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "13.59677,3.768221,56.98712"
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "fae57f26-f196-4c2f-b0e2-2be7a7749c4e",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "ee608830-640c-4b2a-a17c-0ee6cb04fcb1",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "72dcb047-6497-4d84-9cee-0d18d98ce42b",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "f47eb9fe-d64c-4532-b656-b5a4a4a31340"
+              }
+            }
+          ]
+        },
+        {
+          "__guid": "7f238de6-129b-4504-b62f-e00c3b9298e1",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Blocked",
+          "Position": "21.17281,55.2441,-2785.356",
+          "Rotation": "0,0,0,1",
+          "Scale": "6.666667,6.666667,50",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "7cf282aa-4fde-4d9b-9295-a2f669334829",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-10.2825,-15.46879,57.00241"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "7cf282aa-4fde-4d9b-9295-a2f669334829",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "fa4d3ae9-b55d-4af1-a0b8-b8b9000f28f6",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "b6f3acea-82bb-478a-a8f1-153141dec13c",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "4ce02e3f-b323-45d2-887a-3e6b40c99e3f"
+              }
+            },
+            {
+              "__guid": "43564e90-faa5-4b2f-afa4-a45554bbf233",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-0.8652447,-15.47008,57.00202"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "43564e90-faa5-4b2f-afa4-a45554bbf233",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "0c24db57-0a33-4d93-abc5-6c408862cf01",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "f0c198fd-bf6f-4b7a-8e5c-4f62c84eb323",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "ad21ea79-57d4-4d2e-b100-3298caf91751"
+              }
+            },
+            {
+              "__guid": "4d04f102-12b7-451a-b1ae-4bc6f8a58827",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "8.724435,-15.46562,57.00338"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "4d04f102-12b7-451a-b1ae-4bc6f8a58827",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "f09372a9-4deb-4f07-bb5c-0f64c9598e56",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "283f5e94-5076-42e9-975b-5be9e05f7c6b",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "0428682a-70be-4dab-b5de-d86d799b9e9e"
+              }
+            },
+            {
+              "__guid": "12fb4b3e-7acd-40f7-b97c-5eea6a0ad4d1",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-19.85387,-15.49261,56.99524"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "12fb4b3e-7acd-40f7-b97c-5eea6a0ad4d1",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "492f417d-26f9-4465-ae53-75189f088bdb",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "047049d4-46ca-4eb8-8fc8-65c2a07e8324",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "f5fbd1d5-185b-4378-aeef-3737b913ad5c"
+              }
+            },
+            {
+              "__guid": "fe639b0c-deaf-4ed2-a022-4d478ce60695",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-10.351,-5.974482,56.98959"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "fe639b0c-deaf-4ed2-a022-4d478ce60695",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "e727bd75-c56c-4840-a1aa-3cceaf81c10f",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "677fb8f4-6d2d-4bba-a66e-9f27c0f0e817",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "b9139b28-f6f5-44bd-8bde-2c8a938fde6a"
+              }
+            },
+            {
+              "__guid": "3851031f-9d68-4158-acc9-cf5ed3c295cf",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-0.7932978,-5.972206,56.98947"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "3851031f-9d68-4158-acc9-cf5ed3c295cf",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "5b5bf7d1-701a-4f7c-9645-b74bb8b2d95a",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "26185ef4-6faa-4feb-b39b-5a904b753f99",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "b9530060-fb0c-492c-9e55-7e34687de82a"
+              }
+            },
+            {
+              "__guid": "9c9d0e55-a2ea-43a4-a312-bdf1ad14270b",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "8.791602,-5.973968,56.98974"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "9c9d0e55-a2ea-43a4-a312-bdf1ad14270b",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "5ffe76b0-1110-420a-8fcc-4026163786cd",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "5d410672-7762-4239-81fd-9ec472a19b3f",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "890afee1-6f3c-48ab-8899-50040eba7705"
+              }
+            },
+            {
+              "__guid": "e8f082d1-9c81-44cb-bfcd-7e35c79ec428",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-19.93397,-5.973734,56.98837"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "e8f082d1-9c81-44cb-bfcd-7e35c79ec428",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "9200be22-996c-488d-9a99-3c0fa2788310",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "52806fe1-065d-477e-85e3-b99137ab4816",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "580378e6-b5a3-4687-8602-36cd5fdd9920"
+              }
+            },
+            {
+              "__guid": "e73dded8-b01c-4efa-af76-eeb1378c7a81",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-10.36054,3.673092,56.9878"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "e73dded8-b01c-4efa-af76-eeb1378c7a81",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "84c82088-f02f-4266-bc0a-c3ccf3f3466b",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "7bf32138-c27b-4922-bd9a-47ddc2a91c84",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "dc6eab2a-48b6-4ee3-814c-3a977195a1b8"
+              }
+            },
+            {
+              "__guid": "464ebbac-c003-4d15-b90f-b570da3befa7",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-0.7835688,3.673725,56.98777"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "464ebbac-c003-4d15-b90f-b570da3befa7",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "c6223e01-36a4-490b-9365-40ecfc4e49f6",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "840bbeaa-fe27-48df-a2c4-e5d16eb021d5",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "7a078417-fa27-4609-bce5-70aa2b7d54e8"
+              }
+            },
+            {
+              "__guid": "203568ba-ce11-4d53-8207-9afc88234c33",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "8.800964,3.673236,56.98785"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "203568ba-ce11-4d53-8207-9afc88234c33",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "9862bc4f-3ec1-4943-88e2-700b05d1d819",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "4a2954c6-4978-4252-8291-5b7b57e3bb70",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "dcda569c-8b62-4a41-ae4d-c1a02b718ff3"
+              }
+            },
+            {
+              "__guid": "c9278671-bd56-4a70-bcde-ad703e5d1afb",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-19.93789,3.668982,56.98802"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "c9278671-bd56-4a70-bcde-ad703e5d1afb",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "09db809f-17af-4aaf-9b1a-e5c0cfdc7f79",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "f9c0a60f-cc57-4c60-acee-694a18eca003",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "02fe07b8-d9e9-47b6-955a-8e9770baf81b"
+              }
+            },
+            {
+              "__guid": "e75e3429-0f4a-444b-a49d-c56f0908f50c",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-5.622941,8.504511,56.98736"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "e75e3429-0f4a-444b-a49d-c56f0908f50c",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "872841d1-8bcd-44f0-ba5f-337bd0aaa015",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "41819e8e-399e-4b80-b2a6-4ab88eb53279",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "db850f51-7410-4047-98b6-893ce0e6a02d"
+              }
+            },
+            {
+              "__guid": "9b1b688e-9172-4b7f-bb07-d696813d5845",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "3.961478,8.507118,56.98734"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "9b1b688e-9172-4b7f-bb07-d696813d5845",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "04441a18-2981-4761-9c6e-7ecb9eb7edf8",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "80d41bbf-d80a-4de1-af80-265f51232c02",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "3dbb8a77-2f4c-4b5a-9bb7-35fbbf28fafc"
+              }
+            },
+            {
+              "__guid": "dcab3457-fa67-47d3-a8f4-50880bbf18e6",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "13.54592,8.506943,56.98738"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "dcab3457-fa67-47d3-a8f4-50880bbf18e6",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "08b4538a-0585-44cf-a9d6-73c3de02a8aa",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "2cd1f6ea-6872-4889-8338-112da7b25157",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "a0cd3b79-189f-479a-b0db-61f7272b81ab"
+              }
+            },
+            {
+              "__guid": "1861b650-1822-47c5-8d8a-9eaf6552b62e",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-15.15301,8.49229,56.98788"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "1861b650-1822-47c5-8d8a-9eaf6552b62e",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "7588bbbc-c0be-41ca-adf3-fe291a20c096",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "92750915-f29a-44fa-9ed9-77bfcdce620e",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "b463bf25-efd4-4453-ba5e-801e7f7ad94a"
+              }
+            },
+            {
+              "__guid": "79b12a7f-ba61-4309-bc17-0bf335aeb885",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-5.594148,-0.9569407,56.98721"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "79b12a7f-ba61-4309-bc17-0bf335aeb885",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "b284e48e-417a-4b87-ab7b-d663e95599e9",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "5057a042-01c7-4e43-a9f2-e07f29a25264",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "13683199-aa42-41d9-a14c-20f1a595c019"
+              }
+            },
+            {
+              "__guid": "7077300d-c3b5-4436-9ff7-887781bba339",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "3.990813,-0.958275,56.9872"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "7077300d-c3b5-4436-9ff7-887781bba339",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "964f1db6-e414-4f81-b95e-251fe244e575",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "f3f79581-f8ac-4663-9173-a87fbb251816",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "d0689bc6-417d-4ba1-a5be-f2921c854e3c"
+              }
+            },
+            {
+              "__guid": "20382352-6ee5-447a-9ecb-68a7e195dc4f",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "13.57523,-0.9583492,56.98721"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "20382352-6ee5-447a-9ecb-68a7e195dc4f",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "627d3f9b-0dd2-4b24-a46a-95ad34cff9fd",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "998a92c1-4176-4528-b8b8-920d8a1c0997",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "38eab2b0-5683-4d31-8d48-143d8addf073"
+              }
+            },
+            {
+              "__guid": "c0ad9eba-33cf-4d9f-b4a8-933125f5daf0",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-15.15145,-1.153326,56.98825"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "c0ad9eba-33cf-4d9f-b4a8-933125f5daf0",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "2ba844e5-8a12-410a-b83c-74ec0335222e",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "0c76cbb6-ad59-4a4c-ba90-03bc7ed7b854",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "4ab98235-fefb-4efd-9f4f-f307d83126b8"
+              }
+            },
+            {
+              "__guid": "6f95c66e-aa2e-446f-b4cb-0c3e9e059e94",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-5.574143,-10.59806,56.98713"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "6f95c66e-aa2e-446f-b4cb-0c3e9e059e94",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "e9e69ea8-7c46-4aa7-a6b9-f81a6666dd55",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "53d2b1d5-d8c4-470b-a450-3c279c02d195",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "80c8b826-3b57-48fd-bfc7-6eda7f466ed6"
+              }
+            },
+            {
+              "__guid": "545836ec-e344-41fe-99a0-15bbde6e7b19",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "4.010303,-10.59819,56.98713"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "545836ec-e344-41fe-99a0-15bbde6e7b19",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "0238bb28-6a58-45b5-8700-ea0d7bc32cb7",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "3682c0eb-e93b-4ebf-b837-6a97f30373c7",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "3076aa6f-05ef-45f3-be9a-c71ae2f5b484"
+              }
+            },
+            {
+              "__guid": "ffb042c1-12c6-4346-9663-89f58865a729",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "13.59469,-10.5982,56.98713"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "ffb042c1-12c6-4346-9663-89f58865a729",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "4816b2ca-b347-462b-b451-c070db675e13",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "9c8c7ead-7237-4aba-974e-40c6df2e78ac",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "8b9f7302-d1e0-447c-a493-060a8869d636"
+              }
+            },
+            {
+              "__guid": "3feeaac6-4ea3-4bf4-9bce-d82e5014a666",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-15.14152,-10.59899,56.99054"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "3feeaac6-4ea3-4bf4-9bce-d82e5014a666",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "d94a09b3-1de5-48da-8bc9-e25fa65a2a54",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "f3547919-efd4-460f-8515-ab020763b38b",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "43adde4f-442a-4d4c-b737-d9e3172d4e43"
+              }
+            },
+            {
+              "__guid": "2bf35440-86bf-4274-9350-ff182697faf9",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-5.572582,-20.44127,56.98712"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "2bf35440-86bf-4274-9350-ff182697faf9",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "075e363a-e1d0-4e6b-a105-ca16271f96fb",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "726e5253-46f3-49fe-af61-9f1dec6d4f00",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "4f0c4d77-38bc-4021-a93a-bbd27a0d7bb9"
+              }
+            },
+            {
+              "__guid": "c8b74039-8d6b-49bf-8dd2-d20073e86114",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "4.011823,-20.44131,56.98712"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "c8b74039-8d6b-49bf-8dd2-d20073e86114",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "0960bd58-2cf7-4687-833b-af4e6fdf5089",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "12265190-d194-437b-aed4-e66b0a5a5f9b",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "dd26cee8-a28c-4382-a743-fa903c3f6e1a"
+              }
+            },
+            {
+              "__guid": "20074dd4-6751-448c-b03c-28d0c0b48b7f",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "13.59621,-20.44131,56.98712"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "20074dd4-6751-448c-b03c-28d0c0b48b7f",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "fedf023f-1dbb-4423-b901-0fb43200b1f7",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "b868a00d-0808-4f0d-9da2-dc1ae896e2a5",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "083e521e-3014-441d-99f9-a3cc1a3fb9bc"
+              }
+            },
+            {
+              "__guid": "743cf210-a385-4988-a503-793654c254ce",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-15.14213,-20.43986,56.99041"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "743cf210-a385-4988-a503-793654c254ce",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "7ebf2900-8ccc-413e-8b6a-1e3ad11887fd",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "dd14783d-3a94-42da-b2ad-5e055a861546",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "7f2ee74e-d5d5-42ed-a694-7a02b3e099f2"
+              }
+            },
+            {
+              "__guid": "67d6ccd1-6fba-4f77-8736-98a8e5100603",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-10.26827,-25.14267,56.98712"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "67d6ccd1-6fba-4f77-8736-98a8e5100603",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "3b851ec1-bf1d-4654-a329-2962dff25446",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "393b40b9-cff1-4f7d-97f2-c23e6badb137",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "5841ddd2-230e-4612-a232-b0fb66e8e174"
+              }
+            },
+            {
+              "__guid": "39059f9a-0f27-4f2b-bfdc-fe93cb6f3d70",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-0.6838763,-25.14267,56.98712"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "39059f9a-0f27-4f2b-bfdc-fe93cb6f3d70",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "b5c52d53-f301-4845-a076-fd6f9d6c2229",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d64793f8-5513-438d-a66b-ced1bef4cb19",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "f93f1992-314a-4663-a471-b48014fcb02f"
+              }
+            },
+            {
+              "__guid": "9a87c8ed-2661-4cf2-8614-bb88398e0011",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "8.900517,-25.14267,56.98712"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "9a87c8ed-2661-4cf2-8614-bb88398e0011",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "b89039f7-b968-4d18-aaba-f4cfd74513d3",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "4b8109cc-0168-48ba-adb5-8da11e60576c",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "421f62d7-345a-42c5-bc08-a208bdd4b68d"
+              }
+            },
+            {
+              "__guid": "87240d2b-5b1d-4d13-8405-fbe4d23cf202",
+              "__version": 1,
+              "__Prefab": "blocker.prefab",
+              "__PrefabInstancePatch": {
+                "AddedObjects": [],
+                "RemovedObjects": [],
+                "PropertyOverrides": [
+                  {
+                    "Target": {
+                      "Type": "GameObject",
+                      "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                    },
+                    "Property": "Position",
+                    "Value": "-19.85598,-25.12788,56.98864"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "58be92b5-6764-4628-8251-d1dcf1b0c408"
+                    },
+                    "Property": "Tint",
+                    "Value": "0.18051,0.22322,0.69302,1"
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "HoverHeight",
+                    "Value": 0
+                  },
+                  {
+                    "Target": {
+                      "Type": "Component",
+                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                    },
+                    "Property": "LiftHeight",
+                    "Value": 0
+                  }
+                ],
+                "MovedObjects": []
+              },
+              "__PrefabIdToInstanceId": {
+                "fffac654-ef5b-4578-86ff-30129ad09ca4": "87240d2b-5b1d-4d13-8405-fbe4d23cf202",
+                "58be92b5-6764-4628-8251-d1dcf1b0c408": "ed92ee51-0200-41a0-8ac3-eb5c9ac91fba",
+                "46804b44-2a2a-4789-a176-751ea9f8b9ba": "b2d27407-5d89-4734-96f9-e5284f8e11de",
+                "bef97727-57d3-426e-89d0-cf555e820e7b": "e9e40620-ce1c-415c-8808-1f3bbc99542e"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "__guid": "36064c24-5781-4e4d-b1e3-4a016d781904",
@@ -557,1153 +2766,11 @@
       "Children": []
     },
     {
-      "__guid": "6350de5b-8c89-4aeb-aea2-61938564f8b2",
-      "__version": 1,
-      "Flags": 0,
-      "Name": "Brown Pieces",
-      "Position": "0,0,0",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkInterpolation": true,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [],
-      "Children": [
-        {
-          "__guid": "73dba667-c3dd-4fa3-a3db-d8055f6af440",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-19.94887,-1.053716,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "73dba667-c3dd-4fa3-a3db-d8055f6af440",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "9688f8e0-4e5c-4c1c-8555-8eec6597dbb7",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "7b5ef636-6bb3-4098-a78e-d1d7bf437638",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "6332fc82-bd25-41fd-a334-c37346343e50"
-          }
-        },
-        {
-          "__guid": "900b6d02-cd7e-42fe-a409-0a8d2e3f48fc",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-10.36452,-1.053716,56.98711"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "900b6d02-cd7e-42fe-a409-0a8d2e3f48fc",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "fec9bd1e-3694-4f33-9ded-3c0a376a8371",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "bb3a2f37-9fee-482f-90f9-028f3c7cc216",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "694a6aff-c0fe-4cca-9cd8-1c6aa1ee7624"
-          }
-        },
-        {
-          "__guid": "1b1af10e-82c3-471a-a835-419c7247139a",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-0.7795773,-1.053716,56.98711"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "1b1af10e-82c3-471a-a835-419c7247139a",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "6f9f34fb-8089-4c42-9023-3bb1a385b3d9",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "7dda413e-1df0-4870-9eb8-9ab6b47b26dc",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "53bdd191-d4d7-4c0b-82de-ff0769d95f18"
-          }
-        },
-        {
-          "__guid": "868c848e-3e36-4181-863e-c794939c63d1",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "8.804868,-1.053716,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "868c848e-3e36-4181-863e-c794939c63d1",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "8b6b35e1-e044-4461-8a3d-74136adde5d9",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "89cbbdb9-d0f5-4d05-9a09-0d838dbc5b0f",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "9a05a1ef-185f-4a76-aa1d-1652665ac356"
-          }
-        },
-        {
-          "__guid": "1ed420e8-b3c8-41a9-a218-b1b5afb20546",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-19.94861,8.59048,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "1ed420e8-b3c8-41a9-a218-b1b5afb20546",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "28cec412-1402-4a81-bd17-147495ef34ad",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "f1845230-4471-4a83-9d14-7b2d8d494547",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "0725b4ee-fce0-4fed-ac3b-b98230cdf155"
-          }
-        },
-        {
-          "__guid": "7564d0b5-1c82-47c4-8fa3-d1e37b953bbe",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-10.36422,8.59048,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "7564d0b5-1c82-47c4-8fa3-d1e37b953bbe",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "7e6084f7-b759-4934-a43f-74dd681c6828",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d8cdbe70-f7fe-42c1-85c9-26d75781bfb4",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "6f1b696e-e26e-4303-9852-fdc065986c14"
-          }
-        },
-        {
-          "__guid": "8c8e0ac6-9e55-40c0-b164-e4ecab6ef148",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-0.7798226,8.59048,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "8c8e0ac6-9e55-40c0-b164-e4ecab6ef148",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "b32ecd59-8463-4f2a-a129-97a3b37a7be6",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d64dc928-094d-4b0f-b4cb-b61b654c2527",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "7cadbe6b-dca3-4aee-bf63-ff4c94a11396"
-          }
-        },
-        {
-          "__guid": "a836ca0d-6232-4f3b-a049-f99970c47b3c",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "8.804576,8.590596,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "a836ca0d-6232-4f3b-a049-f99970c47b3c",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "b702391d-4361-4697-b635-2fde94c80bea",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "fbd48821-a628-4ac8-8740-00f533b6068d",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "ce93a83e-463a-4bb9-a3c0-2b817cb6ef3f"
-          }
-        },
-        {
-          "__guid": "809b8661-183b-400b-83f5-18eba79a8a30",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-15.15694,3.768224,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "809b8661-183b-400b-83f5-18eba79a8a30",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "6fd1d6ff-6c88-44c2-a5d9-fbf517ffbc01",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "a20fca79-c7a4-4f21-bc9c-255ff6633c84",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "485c58ef-8782-4c1d-80ae-a73af501e394"
-          }
-        },
-        {
-          "__guid": "f8109e4d-b447-4afc-a668-7d415e6430ee",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-5.572549,3.768224,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "f8109e4d-b447-4afc-a668-7d415e6430ee",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "7bbcb65e-3198-4860-8f64-20210f50389d",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "8e905480-9a16-4cf6-89a8-c87d67eaf356",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "7866e78e-a7a7-4491-bb04-307d1b5aa03f"
-          }
-        },
-        {
-          "__guid": "a864da75-1e72-47ab-bed1-80e8f6e8d8d0",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "4.011844,3.768224,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "a864da75-1e72-47ab-bed1-80e8f6e8d8d0",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "db793673-aac8-45a2-94e0-f901766e0394",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "b5f12ac5-1160-422f-8c85-0bec0c0e2966",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "e36e02cf-622b-4a77-b854-f0aff9b300df"
-          }
-        },
-        {
-          "__guid": "fae57f26-f196-4c2f-b0e2-2be7a7749c4e",
-          "__version": 1,
-          "__Prefab": "checkerplayer2.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Name",
-                "Value": "checkerplayer2 (4)"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "13.59616,3.768608,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "fae57f26-f196-4c2f-b0e2-2be7a7749c4e",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "ee608830-640c-4b2a-a17c-0ee6cb04fcb1",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "e3d1b8c6-3bf4-46b5-ac8f-0bfed094959f",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "f47eb9fe-d64c-4532-b656-b5a4a4a31340"
-          }
-        }
-      ]
-    },
-    {
-      "__guid": "33fc8aa3-8a99-41b0-a466-ff3a0293e788",
-      "__version": 1,
-      "Flags": 0,
-      "Name": "Red Pieces",
-      "Position": "0,0,0",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkInterpolation": true,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [],
-      "Children": [
-        {
-          "__guid": "63d5dead-1456-419e-adbf-f9a51a01b171",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "13.59672,-25.16311,56.98731"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "63d5dead-1456-419e-adbf-f9a51a01b171",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "8374641a-25ba-4266-9467-0cb45a43a36c",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "20130a43-6632-487f-aba1-7dc0470dd338",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "599539d6-3e49-44e3-aa4e-581414374c03"
-          }
-        },
-        {
-          "__guid": "d4d13468-048a-4d00-9a3d-5b079e28a7b3",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "13.59671,-15.51945,56.9874"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "d4d13468-048a-4d00-9a3d-5b079e28a7b3",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "aa207c23-5444-4f03-b638-a0b576c7eb30",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "af3a49a1-f0c0-4d7d-a0ec-5e1a4c3443b0",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "6bb75e32-4a5f-4c13-a23a-723b789cf6b2"
-          }
-        },
-        {
-          "__guid": "3218297a-745e-43c1-b5a3-e81df57b7a64",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "8.804293,-20.34146,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "3218297a-745e-43c1-b5a3-e81df57b7a64",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "b4def283-3262-4419-89ce-ad33a936aa80",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "e4e8cbc0-e683-4940-a1cf-5ff761e15bda",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "e1a7b125-bb70-4a54-9ada-60bbb6631117"
-          }
-        },
-        {
-          "__guid": "0dea90e9-b18a-4ef2-8203-e0ec80dca221",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "4.012358,-25.16311,56.98731"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "0dea90e9-b18a-4ef2-8203-e0ec80dca221",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "4d358ec3-2f28-4029-8326-79fc14fdf389",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "ba1d38c7-0e97-49e1-8ccb-f7adbfc47100",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "15ec1cb8-4012-4673-9044-fc87c9fe9fd2"
-          }
-        },
-        {
-          "__guid": "a0519c39-ab86-4933-97e3-6d364c97c0dd",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "4.012354,-15.51946,56.98737"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "a0519c39-ab86-4933-97e3-6d364c97c0dd",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "7cb6b33d-62ec-4c7c-8f1d-a1dc871d56a3",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "41a0e655-b8e4-4b56-94d9-129320afee38",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "6740d599-953a-4cf5-8ecd-c71622c2c27a"
-          }
-        },
-        {
-          "__guid": "f21e0880-12d1-489f-8749-90005ca01f23",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-0.7801091,-20.34146,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "f21e0880-12d1-489f-8749-90005ca01f23",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "35bfaa64-df39-4610-93dd-06428adfbf5d",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "80e02d7a-803e-4056-a285-2874719f9160",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "a1a964ec-e1d0-4bbc-951f-9d287c0a466a"
-          }
-        },
-        {
-          "__guid": "178d3c88-c212-4c1e-b6cb-057d3f0e9ed4",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-5.572294,-25.16311,56.98731"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "178d3c88-c212-4c1e-b6cb-057d3f0e9ed4",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "fd422392-223d-47d1-8e39-60817478e8fe",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "a5e1239a-d8c0-4bca-82bf-dbda63087255",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "9c9b755f-0175-417b-8f88-278d2e3eed9e"
-          }
-        },
-        {
-          "__guid": "1a8e012b-158d-4332-b624-f1e02eeb586d",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-5.572299,-15.51946,56.98738"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "1a8e012b-158d-4332-b624-f1e02eeb586d",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "c6fb95be-f6ac-41a1-8e4c-196e8e96dbeb",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "41569a3c-b057-4ec2-a0ca-f3ad198f53c1",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "bcde775d-13b3-4861-826e-69170746ba9b"
-          }
-        },
-        {
-          "__guid": "74b3b493-f19d-4ff3-8e33-5ad46bfe1b06",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-10.3645,-20.34146,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "74b3b493-f19d-4ff3-8e33-5ad46bfe1b06",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "bd468f29-5072-4f1d-938a-042c3f5f2a84",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d2ca90b7-6716-4282-80ba-24c030422c56",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "c3067366-13a1-45a4-9113-85dca9079bfc"
-          }
-        },
-        {
-          "__guid": "9f90dea3-a1ff-4be4-b4ca-64240438deef",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-15.15653,-25.16311,56.98731"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "9f90dea3-a1ff-4be4-b4ca-64240438deef",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "f5cc22f2-0143-45f9-95e1-6b7dbddd9a59",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "9c4dfeea-5128-4dee-a641-b2096281310a",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "3719e03f-c737-4bb2-ba8d-571814fc2031"
-          }
-        },
-        {
-          "__guid": "066e70d1-e9f1-48d1-b88c-f959166d9e4b",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-15.15658,-15.51945,56.9874"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "066e70d1-e9f1-48d1-b88c-f959166d9e4b",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "57747258-b802-46d4-8f00-49dc19329839",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "e3f75e0d-5c69-44b6-9fbe-1789f1f17841",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "5c5090c5-65c6-4939-8737-45aa28a95f87"
-          }
-        },
-        {
-          "__guid": "1e6cd848-44d2-4dbc-9b2d-01a7d66f0a73",
-          "__version": 1,
-          "__Prefab": "checkerplayer1.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
-                },
-                "Property": "Position",
-                "Value": "-19.94884,-20.3417,56.98712"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "IsSelected",
-                "Value": false
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                },
-                "Property": "LerpSpeed",
-                "Value": 5
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "fffac654-ef5b-4578-86ff-30129ad09ca4": "1e6cd848-44d2-4dbc-9b2d-01a7d66f0a73",
-            "58be92b5-6764-4628-8251-d1dcf1b0c408": "ab778789-627c-4198-950b-6e960c6d2c1c",
-            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d19572e4-449a-4568-b31d-de8b19a57668",
-            "bef97727-57d3-426e-89d0-cf555e820e7b": "797cdd19-b33e-479a-8a1d-e8ebe1b43d8a"
-          }
-        }
-      ]
-    },
-    {
       "__guid": "6e2eb525-992c-458e-9194-4885c701dfd6",
       "__version": 1,
       "Flags": 0,
       "Name": "Game",
-      "Position": "0,0,0",
+      "Position": "0,-64.49322,72.20419",
       "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",
@@ -1716,17 +2783,155 @@
       "Components": [
         {
           "__type": "Checkers.CheckersGame",
-          "__guid": "64f6fde6-621b-4199-ae59-d2bc668148e8",
+          "__guid": "d6497c09-aebd-48ba-ad5c-25d733a44089",
           "__enabled": true,
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
           "OnComponentFixedUpdate": null,
           "OnComponentStart": null,
-          "OnComponentUpdate": null
+          "OnComponentUpdate": null,
+          "PlayerPrefab": {
+            "_type": "gameobject",
+            "prefab": "player.prefab"
+          }
         }
       ],
       "Children": []
+    },
+    {
+      "__guid": "94014f41-8728-4412-a26b-8cebf39ea1c3",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Lighting",
+      "Position": "0,0,120.8682",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "4bb3bf25-28c8-473b-a477-02efe4cc21d5",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "2D Skybox",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "skybox",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SkyBox2D",
+              "__guid": "f40e575f-54a0-4c7a-857b-6dfd06fd4fe8",
+              "__enabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "SkyIndirectLighting": true,
+              "SkyMaterial": "materials/skybox/skybox_workshop.vmat",
+              "Tint": "1,1,1,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "b09f6ff1-f851-459e-b857-e6082ce7c75a",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Envmap Probe",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.EnvmapProbe",
+              "__guid": "3fbdce71-1dbb-4cf6-ac3f-e22d4d41142e",
+              "__enabled": true,
+              "Bounds": {
+                "Mins": "-1000,-1000,-1000",
+                "Maxs": "1000,1000,1000"
+              },
+              "DelayBetweenUpdates": 0.1,
+              "Feathering": 11.289124,
+              "FrameInterval": 5,
+              "MaxDistance": 512,
+              "MultiBounce": false,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Projection": "Box",
+              "RenderDynamically": true,
+              "Resolution": "Small",
+              "Texture": "textures/cubemaps/default2.vtex",
+              "TintColor": "1,1,1,1",
+              "UpdateStrategy": "OnEnabled",
+              "ZFar": 4096,
+              "ZNear": 16
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "74b6b2de-1d77-41bd-8975-44b6fc1fc60e",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Directional Light",
+          "Position": "0,0,200",
+          "Rotation": "-0.2459842,0.5938582,0.2931525,0.7077327",
+          "Scale": "1,1,1",
+          "Tags": "light_directional,light",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.DirectionalLight",
+              "__guid": "75929325-f4e3-4915-8917-eec434b36125",
+              "__enabled": true,
+              "FogMode": "Disabled",
+              "FogStrength": 1,
+              "LightColor": "0.91373,0.98039,1,1",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Shadows": true,
+              "SkyColor": "1,0,0,0"
+            }
+          ],
+          "Children": []
+        }
+      ]
     }
   ],
   "SceneProperties": {

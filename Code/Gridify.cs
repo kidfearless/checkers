@@ -5,16 +5,24 @@ namespace Checkers;
 
 public partial class Gridify : Component
 {
-	[Property] public Vector2 CellCount { get; set; } = new(8, 8);
+	[Property] public Vector2Int CellCount { get; set; } = new(8, 8);
 	[Property] public float HeightOffset { get; set; } = 0;
 	[Property] public float LerpSpeed { get; set; } = 5f;
 
-	public MeshComponent Mesh => GameObject.GetComponent<MeshComponent>()! ?? throw null!;
+	[Property] public MeshComponent Mesh { get; set; }
 	public float CellWidth => (Mesh.LocalBounds.Maxs.x - Mesh.LocalBounds.Mins.x) / CellCount.x;
 	public float CellHeight => (Mesh.LocalBounds.Maxs.y - Mesh.LocalBounds.Mins.y) / CellCount.y;
 	protected override void DrawGizmos()
 	{
 		DrawGrid();
+	}
+
+	protected override void OnFixedUpdate()
+	{
+		if (!Scene.IsEditor)
+		{
+			return;
+		}
 		SnapPieces();
 	}
 
@@ -44,7 +52,7 @@ public partial class Gridify : Component
 	{
 		foreach (var piece in Scene.GetAllComponents<GamePiece>())
 		{
-			if (Scene.Editor.SelectedGameObject == piece.GameObject || piece.IsSelected)
+			if (Scene.Editor.SelectedGameObject == piece.GameObject || piece.IsSelected || piece.IsHovered)
 			{
 				continue;
 			}
@@ -70,7 +78,25 @@ public partial class Gridify : Component
 		piece.WorldPosition = newWorld;
 	}
 
-	Cell LocalToCell(Vector3 gridLocalPos)
+	public Cell? TryGetCellFromWorldPosition(Vector3 worldPosition)
+	{
+		Vector3 gridLocalPos = GameObject.Transform.World.PointToLocal(worldPosition);
+		float cellX = (gridLocalPos.x - Mesh.LocalBounds.Mins.x) / CellWidth;
+		float cellY = (gridLocalPos.y - Mesh.LocalBounds.Mins.y) / CellHeight;
+
+		if (cellX < 0 || cellY < 0)
+		{
+			return null;
+		}
+		if (cellX > CellCount.x || cellY > CellCount.y)
+		{
+			return null;
+		}
+
+		return ((int)cellX, (int)cellY);
+	}
+
+	public Cell LocalToCell(Vector3 gridLocalPos)
 	{
 		float cellX = (gridLocalPos.x - Mesh.LocalBounds.Mins.x) / CellWidth;
 		float cellY = (gridLocalPos.y - Mesh.LocalBounds.Mins.y) / CellHeight;
@@ -81,7 +107,7 @@ public partial class Gridify : Component
 		return ((int)cellX, (int)cellY);
 	}
 
-	Vector3 GetCellCenter(Cell cell)
+	public Vector3 GetCellCenter(Cell cell)
 	{
 		float centerX = Mesh.LocalBounds.Mins.x + (cell.X + 0.5f) * CellWidth;
 		float centerY = Mesh.LocalBounds.Mins.y + (cell.Y + 0.5f) * CellHeight;
@@ -89,9 +115,19 @@ public partial class Gridify : Component
 
 		return new Vector3(centerX, centerY, centerZ);
 	}
+
+	public Vector3 GetCellCenterGlobal(Cell cell)
+	{
+		float centerX = Mesh.LocalBounds.Mins.x + (cell.X + 0.5f) * CellWidth;
+		float centerY = Mesh.LocalBounds.Mins.y + (cell.Y + 0.5f) * CellHeight;
+		float centerZ = Mesh.LocalBounds.Maxs.z + HeightOffset;
+		var local = new Vector3(centerX, centerY, centerZ);
+		Vector3 worldPos = GameObject.Transform.World.PointToWorld(local);
+		return worldPos;
+	}
 }
 
-internal record struct Cell(int X, int Y)
+public record struct Cell(int X, int Y)
 {
 	public static implicit operator (int, int)(Cell value)
 	{

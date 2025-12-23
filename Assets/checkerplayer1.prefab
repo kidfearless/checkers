@@ -45,6 +45,12 @@
         "__type": "Checkers.GamePiece",
         "__guid": "46804b44-2a2a-4789-a176-751ea9f8b9ba",
         "__enabled": true,
+        "HoverHeight": 1,
+        "IsHovered": false,
+        "IsSelectable": true,
+        "IsSelected": false,
+        "LerpSpeed": 10,
+        "LiftHeight": 2,
         "OnComponentDestroy": null,
         "OnComponentDisabled": null,
         "OnComponentEnabled": null,
@@ -78,7 +84,26 @@
         "SurfaceVelocity": "0,0,0"
       }
     ],
-    "Children": []
+    "Children": [],
+    "__properties": {
+      "NetworkInterpolation": true,
+      "TimeScale": 1,
+      "WantsSystemScene": true,
+      "Metadata": {},
+      "NavMesh": {
+        "Enabled": false,
+        "IncludeStaticBodies": true,
+        "IncludeKeyframedBodies": true,
+        "EditorAutoUpdate": true,
+        "AgentHeight": 64,
+        "AgentRadius": 16,
+        "AgentStepSize": 18,
+        "AgentMaxSlope": 40,
+        "ExcludedBodies": "",
+        "IncludedBodies": ""
+      }
+    },
+    "__variables": []
   },
   "ResourceVersion": 2,
   "ShowInMenu": false,
