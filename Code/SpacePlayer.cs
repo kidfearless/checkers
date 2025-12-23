@@ -21,34 +21,34 @@ public sealed class SpacePlayer : Component
 
 	protected override void OnAwake()
 	{
-		if (IsProxy) return;
-
 		Body.Gravity = false;
 		Body.LinearDamping = LinearDamping;
 		Body.AngularDamping = AngularDamping;
 		Collider.Radius = Radius;
-		Camera?.IsMainCamera = true;
 	}
 
 	protected override void OnStart()
 	{
-		if(IsProxy)
+		if (IsProxy)
 		{
-			Camera?.Enabled = false;
+			return;
 		}
 
-
-		if (IsProxy) return;
-
+		Camera.Enabled = true;
 		Mouse.Visibility = MouseVisibility.Visible;
 	}
 
 	protected override void OnUpdate()
 	{
-		if (IsProxy) return;
+		if (IsProxy)
+		{
+			Camera.WorldRotation = EyeAngles.ToRotation();
+
+			return;
+		}
+
 
 		UpdateEyeAngles();
-
 		HandleCoinSelect();
 	}
 
@@ -75,7 +75,11 @@ public sealed class SpacePlayer : Component
 
 	protected override void OnFixedUpdate()
 	{
-		if (IsProxy) return;
+		if (IsProxy)// needed?
+		{
+			return;
+		}
+
 		var input = Input.AnalogMove;
 		if (input.Length == 0)
 		{
@@ -122,7 +126,6 @@ public sealed class SpacePlayer : Component
 
 		HandleSelect(tr);
 	}
-
 	private void HandleSelect(SceneTraceResult tr)
 	{
 		if (!Input.Pressed("attack1"))

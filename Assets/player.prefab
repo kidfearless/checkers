@@ -54,7 +54,7 @@
         "__guid": "f6ede5ea-75e1-4fa1-84c7-9dc1979b01bf",
         "__enabled": true,
         "AngularDamping": 1,
-        "EnableImpactDamage": true,
+        "EnableImpactDamage": false,
         "Gravity": false,
         "GravityScale": 1,
         "ImpactDamage": 0,
@@ -140,7 +140,7 @@
           {
             "__type": "Sandbox.CameraComponent",
             "__guid": "b179ba4b-78d8-42dc-9c92-7534c1587cd6",
-            "__enabled": true,
+            "__enabled": false,
             "BackgroundColor": "0.33333,0.46275,0.52157,1",
             "ClearFlags": "All",
             "EnablePostProcessing": true,
