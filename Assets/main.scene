@@ -41,7 +41,7 @@
       "__version": 1,
       "Flags": 0,
       "Name": "Player",
-      "Position": "93.99093,3.108491,21.74699",
+      "Position": "99.77678,3.108491,21.74699",
       "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",
@@ -62,12 +62,6 @@
             "component_id": "19889991-8261-4513-8277-704eb366ba42",
             "go": "460e2d43-1f8a-4d19-b58a-f63b98fdbbf1",
             "component_type": "Rigidbody"
-          },
-          "Camera": {
-            "_type": "component",
-            "component_id": "9fee2859-08a3-4486-b63d-8ab56767f2af",
-            "go": "460e2d43-1f8a-4d19-b58a-f63b98fdbbf1",
-            "component_type": "CameraComponent"
           },
           "Collider": {
             "_type": "component",
@@ -155,37 +149,57 @@
           "OnComponentStart": null,
           "OnComponentUpdate": null,
           "RightMouseAction": "Attack2"
-        },
-        {
-          "__type": "Sandbox.CameraComponent",
-          "__guid": "9fee2859-08a3-4486-b63d-8ab56767f2af",
-          "__enabled": true,
-          "BackgroundColor": "0.33333,0.46275,0.52157,1",
-          "ClearFlags": "All",
-          "EnablePostProcessing": true,
-          "FieldOfView": 60,
-          "FovAxis": "Horizontal",
-          "IsMainCamera": true,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "Orthographic": false,
-          "OrthographicHeight": 1204,
-          "PostProcessAnchor": null,
-          "Priority": 1,
-          "RenderExcludeTags": "",
-          "RenderTags": "",
-          "RenderTexture": null,
-          "TargetEye": "None",
-          "Viewport": "0,0,1,1",
-          "ZFar": 10000,
-          "ZNear": 10
         }
       ],
-      "Children": []
+      "Children": [
+        {
+          "__guid": "d37cb870-2055-421c-8f30-ce3a66079779",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Camera",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.CameraComponent",
+              "__guid": "c24bf2eb-1175-4bc4-acf2-b881741af85d",
+              "__enabled": true,
+              "BackgroundColor": "0.33333,0.46275,0.52157,1",
+              "ClearFlags": "All",
+              "EnablePostProcessing": true,
+              "FieldOfView": 60,
+              "FovAxis": "Horizontal",
+              "IsMainCamera": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Orthographic": false,
+              "OrthographicHeight": 1204,
+              "PostProcessAnchor": null,
+              "Priority": 1,
+              "RenderExcludeTags": "",
+              "RenderTags": "",
+              "RenderTexture": null,
+              "TargetEye": "None",
+              "Viewport": "0,0,1,1",
+              "ZFar": 10000,
+              "ZNear": 10
+            }
+          ],
+          "Children": []
+        }
+      ]
     },
     {
       "__guid": "f766ffb6-0f68-4d6e-a295-d37f0de01902",
@@ -195,7 +209,7 @@
       "Position": "-4.714394,-7.999974,-0.5077934",
       "Rotation": "0.00000005960464,0.00000005960464,-0.7071067,0.7071067",
       "Scale": "1,1,1",
-      "Tags": "",
+      "Tags": "gamepiece",
       "Enabled": true,
       "NetworkMode": 2,
       "NetworkInterpolation": true,
@@ -311,7 +325,7 @@
       "__version": 1,
       "Flags": 0,
       "Name": "Board",
-      "Position": "-3.175922,-8.286615,31.82717",
+      "Position": "-3.175922,-8.286615,55.70712",
       "Rotation": "0,0,0,1",
       "Scale": "0.15,0.15,0.02",
       "Tags": "",
@@ -327,7 +341,7 @@
           "__guid": "0db67ef3-b528-4bba-a040-010568583b05",
           "__enabled": true,
           "ColliderFlags": 0,
-          "Collision": "Hull",
+          "Collision": "Mesh",
           "Color": "1,1,1,1",
           "Elasticity": null,
           "Friction": null,
@@ -335,7 +349,7 @@
           "IsTrigger": false,
           "Mesh": {
             "Topology": "H4sIAAAAAAAACl2QCQ7CMAwEp4Qj3NBy/f+laMRGsohUVbFn1+t04ANs+Z0VsM69AwfgBFyAKZ9MPXdgk3qLnsI+Um/h/me9i2ZXfFvYOazafTJN0XRgKZmPyWtfXvYVL73PZRd52WdYPa7xtC8veys7u6t17/7t6Tn0ZtFjvIXZR895zjKjPWf4NiOrGt+ivpXZ3XnozaOndVn9vvVkkTjEAQAA",
-            "Position": "-3.175922,-8.286615,31.82717",
+            "Position": "-3.175922,-8.286615,55.70712",
             "Rotation": "0,0,0,1",
             "Positions": [
               "-127.7919,-128.5849,64",
@@ -392,18 +406,18 @@
             "TextureScale": [
               "0.075,0.07500003",
               "0.0375,0.03750002",
-              "0.01875001,0.002500003",
-              "0.01875001,0.002500003",
-              "0.01875001,0.002500003",
-              "0.01875,0.002500002"
+              "0.01875001,0.002499999",
+              "0.01875001,0.002499999",
+              "0.01875001,0.002499999",
+              "0.01875,0.002499999"
             ],
             "TextureOffset": [
               "170.5745,145.3944",
               "341.1489,290.7887",
-              "581.5773,815.6229",
-              "442.4226,815.6223",
-              "341.7022,815.6229",
-              "682.2979,815.6243"
+              "581.5773,127.6238",
+              "442.4225,127.6262",
+              "341.7023,127.6258",
+              "682.2979,127.6301"
             ],
             "MaterialIndex": [
               0,
@@ -464,10 +478,11 @@
         },
         {
           "__type": "Checkers.Gridify",
-          "__guid": "1287df0c-4acd-4e73-ba78-f5ffdfe067ea",
+          "__guid": "56f828ae-0bc1-48d3-9836-3f3fae5c5abd",
           "__enabled": true,
           "CellCount": "8,8",
           "HeightOffset": 0,
+          "LerpSpeed": 5,
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
@@ -559,724 +574,604 @@
       "Components": [],
       "Children": [
         {
-          "__guid": "bbebdfe6-40cf-4c11-a03e-d2dc260c50c4",
+          "__guid": "73dba667-c3dd-4fa3-a3db-d8055f6af440",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (4)",
-          "Position": "13.81925,3.336258,33.4823",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "e9c75c11-22fd-404c-93cb-6d5adfbfbb61",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-19.94887,-1.053716,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "73dba667-c3dd-4fa3-a3db-d8055f6af440",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "9688f8e0-4e5c-4c1c-8555-8eec6597dbb7",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "7b5ef636-6bb3-4098-a78e-d1d7bf437638",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "6332fc82-bd25-41fd-a334-c37346343e50"
+          }
         },
         {
-          "__guid": "9f623fdd-d0ba-48f0-b56d-b015ff629159",
+          "__guid": "900b6d02-cd7e-42fe-a409-0a8d2e3f48fc",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (3)",
-          "Position": "9.256626,3.336258,33.4823",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "c8805563-5fe7-443e-bfc2-d2ca5ff19e62",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-10.36452,-1.053716,56.98711"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "900b6d02-cd7e-42fe-a409-0a8d2e3f48fc",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "fec9bd1e-3694-4f33-9ded-3c0a376a8371",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "bb3a2f37-9fee-482f-90f9-028f3c7cc216",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "694a6aff-c0fe-4cca-9cd8-1c6aa1ee7624"
+          }
         },
         {
-          "__guid": "e19e905f-ff09-47e5-b53d-845756098715",
+          "__guid": "1b1af10e-82c3-471a-a835-419c7247139a",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (2)",
-          "Position": "4.161299,3.336258,33.4823",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "3dfbfde3-e604-4365-a3b6-deaf5f658a18",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-0.7795773,-1.053716,56.98711"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "1b1af10e-82c3-471a-a835-419c7247139a",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "6f9f34fb-8089-4c42-9023-3bb1a385b3d9",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "7dda413e-1df0-4870-9eb8-9ab6b47b26dc",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "53bdd191-d4d7-4c0b-82de-ff0769d95f18"
+          }
         },
         {
-          "__guid": "ba5dda93-30e3-4a26-8e5a-54d8fe21ad81",
+          "__guid": "868c848e-3e36-4181-863e-c794939c63d1",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (12)",
-          "Position": "4.027735,8.500008,34.29536",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "04a92c9f-89b3-4970-a523-8f89e3502a68",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "8.804868,-1.053716,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "868c848e-3e36-4181-863e-c794939c63d1",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "8b6b35e1-e044-4461-8a3d-74136adde5d9",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "89cbbdb9-d0f5-4d05-9a09-0d838dbc5b0f",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "9a05a1ef-185f-4a76-aa1d-1652665ac356"
+          }
         },
         {
-          "__guid": "6f6fd78f-bf0a-4030-845f-ee7301d81fca",
+          "__guid": "1ed420e8-b3c8-41a9-a218-b1b5afb20546",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (13)",
-          "Position": "8.842113,8.500008,34.29536",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "cbeda62c-4645-4462-b287-55ecdcfc5e5f",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-19.94861,8.59048,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "1ed420e8-b3c8-41a9-a218-b1b5afb20546",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "28cec412-1402-4a81-bd17-147495ef34ad",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "f1845230-4471-4a83-9d14-7b2d8d494547",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "0725b4ee-fce0-4fed-ac3b-b98230cdf155"
+          }
         },
         {
-          "__guid": "8b747317-e4e5-49b2-9cb1-45eef11672d8",
+          "__guid": "7564d0b5-1c82-47c4-8fa3-d1e37b953bbe",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (1)",
-          "Position": "0,3.336258,33.4823",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "21c5b463-231e-48a4-9f9b-391972195023",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-10.36422,8.59048,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "7564d0b5-1c82-47c4-8fa3-d1e37b953bbe",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "7e6084f7-b759-4934-a43f-74dd681c6828",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d8cdbe70-f7fe-42c1-85c9-26d75781bfb4",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "6f1b696e-e26e-4303-9852-fdc065986c14"
+          }
         },
         {
-          "__guid": "91100264-bb4d-49cd-bb2e-c6d71ae0b61b",
+          "__guid": "8c8e0ac6-9e55-40c0-b164-e4ecab6ef148",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (11)",
-          "Position": "-0.784596,8.500008,34.29536",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "b4cb6bba-08dc-4f05-809b-3bcd751a24a0",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-0.7798226,8.59048,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "8c8e0ac6-9e55-40c0-b164-e4ecab6ef148",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "b32ecd59-8463-4f2a-a129-97a3b37a7be6",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d64dc928-094d-4b0f-b4cb-b61b654c2527",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "7cadbe6b-dca3-4aee-bf63-ff4c94a11396"
+          }
         },
         {
-          "__guid": "9f40ec42-945e-4743-bde7-2e8eab7968b9",
+          "__guid": "a836ca0d-6232-4f3b-a049-f99970c47b3c",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (6)",
-          "Position": "-5.435899,3.336258,34.02903",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "cb701a6b-ca6f-45f8-9e7c-32ad442ba05c",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "8.804576,8.590596,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "a836ca0d-6232-4f3b-a049-f99970c47b3c",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "b702391d-4361-4697-b635-2fde94c80bea",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "fbd48821-a628-4ac8-8740-00f533b6068d",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "ce93a83e-463a-4bb9-a3c0-2b817cb6ef3f"
+          }
         },
         {
-          "__guid": "4588268f-68bd-4bb6-a080-82acb1d8cf8d",
+          "__guid": "809b8661-183b-400b-83f5-18eba79a8a30",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (10)",
-          "Position": "-5.766618,8.500008,34.29536",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "5b0a0cb6-1d27-4fa8-be78-28d3d4c0839c",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-15.15694,3.768224,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "809b8661-183b-400b-83f5-18eba79a8a30",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "6fd1d6ff-6c88-44c2-a5d9-fbf517ffbc01",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "a20fca79-c7a4-4f21-bc9c-255ff6633c84",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "485c58ef-8782-4c1d-80ae-a73af501e394"
+          }
         },
         {
-          "__guid": "5afcd8bb-81cf-49c5-9ba8-007208819dbe",
+          "__guid": "f8109e4d-b447-4afc-a668-7d415e6430ee",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (5)",
-          "Position": "-10.60129,3.336258,34.02903",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "aa6149e8-294e-438d-9f12-366389fb580f",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-5.572549,3.768224,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "f8109e4d-b447-4afc-a668-7d415e6430ee",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "7bbcb65e-3198-4860-8f64-20210f50389d",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "8e905480-9a16-4cf6-89a8-c87d67eaf356",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "7866e78e-a7a7-4491-bb04-307d1b5aa03f"
+          }
         },
         {
-          "__guid": "545f45de-87f7-43be-99e9-f32b63fadb25",
+          "__guid": "a864da75-1e72-47ab-bed1-80e8f6e8d8d0",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2",
-          "Position": "-14.99909,3.336258,33.4823",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "526e7ed8-3c43-458e-af49-7540bb3f9f38",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "4.011844,3.768224,56.98712"
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "a864da75-1e72-47ab-bed1-80e8f6e8d8d0",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "db793673-aac8-45a2-94e0-f901766e0394",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "b5f12ac5-1160-422f-8c85-0bec0c0e2966",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "e36e02cf-622b-4a77-b854-f0aff9b300df"
+          }
         },
         {
-          "__guid": "338c3c16-4bc8-4d49-8788-2c004b3dfded",
+          "__guid": "fae57f26-f196-4c2f-b0e2-2be7a7749c4e",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (9)",
-          "Position": "-10.34029,8.500008,34.29536",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "8307f7e0-b5f8-4045-9aac-d1b546f8757c",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer2.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Name",
+                "Value": "checkerplayer2 (4)"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "10a92cb1-fe8d-40e7-8a61-d3d760832655",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (8)",
-          "Position": "-15.01908,8.500008,34.29536",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "a2321731-19d2-496f-9cb2-4a1419502fe3",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "13.59616,3.768608,56.98712"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "c36cefa3-3ca3-4cf2-80d0-0fc08919ed41",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2",
-          "Position": "-20.0424,3.146286,33.4823",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "a6eff502-3a93-48e0-a457-ff4a916c3645",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "bb17b7d9-c2b5-46df-975b-0c9c7615133e",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (7)",
-          "Position": "-19.54589,8.500008,34.29536",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "c13ce9ca-0c4b-4f0b-8e8e-18796b8371b1",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
-              },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "101d34a2-d534-4531-a73b-8c1a2df8c892",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer2 (14)",
-          "Position": "13.3495,8.500008,34.29536",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "f67b5dc7-8899-44b5-9842-0837e3f22a45",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer2.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
-              },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "fae57f26-f196-4c2f-b0e2-2be7a7749c4e",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "ee608830-640c-4b2a-a17c-0ee6cb04fcb1",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "e3d1b8c6-3bf4-46b5-ac8f-0bfed094959f",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "f47eb9fe-d64c-4532-b656-b5a4a4a31340"
+          }
         }
       ]
     },
@@ -1298,748 +1193,540 @@
       "Components": [],
       "Children": [
         {
-          "__guid": "81534e37-1922-4b65-a4c2-b47edf058b91",
+          "__guid": "63d5dead-1456-419e-adbf-f9a51a01b171",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "13.30868,-25.26445,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "9f6ed77c-884c-4ba8-8ddf-23d6915959b2",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "13.59672,-25.16311,56.98731"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "63d5dead-1456-419e-adbf-f9a51a01b171",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "8374641a-25ba-4266-9467-0cb45a43a36c",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "20130a43-6632-487f-aba1-7dc0470dd338",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "599539d6-3e49-44e3-aa4e-581414374c03"
+          }
         },
         {
-          "__guid": "2955ebf0-726c-4e05-a379-635c4686d364",
+          "__guid": "d4d13468-048a-4d00-9a3d-5b079e28a7b3",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "8.402916,-25.25122,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "df2e5c90-241c-4b7e-a822-5c515cf3ad2d",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "13.59671,-15.51945,56.9874"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "d4d13468-048a-4d00-9a3d-5b079e28a7b3",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "aa207c23-5444-4f03-b638-a0b576c7eb30",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "af3a49a1-f0c0-4d7d-a0ec-5e1a4c3443b0",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "6bb75e32-4a5f-4c13-a23a-723b789cf6b2"
+          }
         },
         {
-          "__guid": "4d334843-8500-496d-90ae-aea887c67a08",
+          "__guid": "3218297a-745e-43c1-b5a3-e81df57b7a64",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "3.824542,-25.48746,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "3ecc9557-b9ca-46b5-8a89-4ab082271db0",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "8.804293,-20.34146,56.98712"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "3218297a-745e-43c1-b5a3-e81df57b7a64",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "b4def283-3262-4419-89ce-ad33a936aa80",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "e4e8cbc0-e683-4940-a1cf-5ff761e15bda",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "e1a7b125-bb70-4a54-9ada-60bbb6631117"
+          }
         },
         {
-          "__guid": "14ee868b-ac12-4f2b-b275-58542658808c",
+          "__guid": "0dea90e9-b18a-4ef2-8203-e0ec80dca221",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-0.8222389,-25.33855,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "5f02aec0-032a-4c92-b2bd-a4b5847e3d81",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "4.012358,-25.16311,56.98731"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "0dea90e9-b18a-4ef2-8203-e0ec80dca221",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "4d358ec3-2f28-4029-8326-79fc14fdf389",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "ba1d38c7-0e97-49e1-8ccb-f7adbfc47100",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "15ec1cb8-4012-4673-9044-fc87c9fe9fd2"
+          }
         },
         {
-          "__guid": "7be3d92b-5553-4fc5-861e-6965473151a7",
+          "__guid": "a0519c39-ab86-4933-97e3-6d364c97c0dd",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-5.34574,-25.27303,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "3d1136b9-26c9-4123-8bbf-dfa0ae2f0baf",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "4.012354,-15.51946,56.98737"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "a0519c39-ab86-4933-97e3-6d364c97c0dd",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "7cb6b33d-62ec-4c7c-8f1d-a1dc871d56a3",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "41a0e655-b8e4-4b56-94d9-129320afee38",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "6740d599-953a-4cf5-8ecd-c71622c2c27a"
+          }
         },
         {
-          "__guid": "31f26faf-64f1-4f1f-95a9-ad8ce104f4a0",
+          "__guid": "f21e0880-12d1-489f-8749-90005ca01f23",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-0.9662318,-20.47231,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "b03062c0-3b2e-4b20-bc07-162498af911b",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-0.7801091,-20.34146,56.98712"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "f21e0880-12d1-489f-8749-90005ca01f23",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "35bfaa64-df39-4610-93dd-06428adfbf5d",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "80e02d7a-803e-4056-a285-2874719f9160",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "a1a964ec-e1d0-4bbc-951f-9d287c0a466a"
+          }
         },
         {
-          "__guid": "634ba40a-33bc-43d2-8566-65ad34cec112",
+          "__guid": "178d3c88-c212-4c1e-b6cb-057d3f0e9ed4",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-5.268147,-20.77796,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "27d514ab-81dd-4bfe-861d-d95c74ea102f",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-5.572294,-25.16311,56.98731"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "178d3c88-c212-4c1e-b6cb-057d3f0e9ed4",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "fd422392-223d-47d1-8e39-60817478e8fe",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "a5e1239a-d8c0-4bca-82bf-dbda63087255",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "9c9b755f-0175-417b-8f88-278d2e3eed9e"
+          }
         },
         {
-          "__guid": "1c56afb8-6111-47a7-a126-5874d6041637",
+          "__guid": "1a8e012b-158d-4332-b624-f1e02eeb586d",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "3.771704,-20.68929,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "46d8cff5-b550-44e7-b525-094607ab08f2",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-5.572299,-15.51946,56.98738"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "1a8e012b-158d-4332-b624-f1e02eeb586d",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "c6fb95be-f6ac-41a1-8e4c-196e8e96dbeb",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "41569a3c-b057-4ec2-a0ca-f3ad198f53c1",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "bcde775d-13b3-4861-826e-69170746ba9b"
+          }
         },
         {
-          "__guid": "1d922dda-1fc2-49e6-a103-770bc23df664",
+          "__guid": "74b3b493-f19d-4ff3-8e33-5ad46bfe1b06",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "8.929972,-20.60878,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "bd192f0e-51bb-4421-8188-942dcf3ed61b",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-10.3645,-20.34146,56.98712"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "74b3b493-f19d-4ff3-8e33-5ad46bfe1b06",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "bd468f29-5072-4f1d-938a-042c3f5f2a84",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d2ca90b7-6716-4282-80ba-24c030422c56",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "c3067366-13a1-45a4-9113-85dca9079bfc"
+          }
         },
         {
-          "__guid": "daf28f58-7d53-4fcc-b557-909e263384e0",
+          "__guid": "9f90dea3-a1ff-4be4-b4ca-64240438deef",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "13.33061,-20.71336,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "0769a4d9-95a8-4130-9893-625c9c21771e",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-15.15653,-25.16311,56.98731"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "9f90dea3-a1ff-4be4-b4ca-64240438deef",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "f5cc22f2-0143-45f9-95e1-6b7dbddd9a59",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "9c4dfeea-5128-4dee-a641-b2096281310a",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "3719e03f-c737-4bb2-ba8d-571814fc2031"
+          }
         },
         {
-          "__guid": "3fb7bf26-3645-4f15-b20f-7d53a5ab4fdd",
+          "__guid": "066e70d1-e9f1-48d1-b88c-f959166d9e4b",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-10.32745,-25.09494,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "04314aea-9b10-4827-b213-378feffea0fc",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-15.15658,-15.51945,56.9874"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
+              },
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "066e70d1-e9f1-48d1-b88c-f959166d9e4b",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "57747258-b802-46d4-8f00-49dc19329839",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "e3f75e0d-5c69-44b6-9fbe-1789f1f17841",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "5c5090c5-65c6-4939-8737-45aa28a95f87"
+          }
         },
         {
-          "__guid": "bba0876b-6ef1-4eac-8871-2f3b2e816d3a",
+          "__guid": "1e6cd848-44d2-4dbc-9b2d-01a7d66f0a73",
           "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-10.29687,-20.61582,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "4bdd9e7a-a1dc-411d-a29c-13f482c2268e",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+          "__Prefab": "checkerplayer1.prefab",
+          "__PrefabInstancePatch": {
+            "AddedObjects": [],
+            "RemovedObjects": [],
+            "PropertyOverrides": [
+              {
+                "Target": {
+                  "Type": "GameObject",
+                  "IdValue": "fffac654-ef5b-4578-86ff-30129ad09ca4"
+                },
+                "Property": "Position",
+                "Value": "-19.94884,-20.3417,56.98712"
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "37b651c6-e917-4a1f-b1ae-db5c138d8faf",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-15.22978,-25.06955,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "9177d523-4255-46a6-8173-186655e80b8b",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "IsSelected",
+                "Value": false
               },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "b03a35ad-0b9d-4ce1-9977-36d7efe402ea",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-15.25562,-20.13624,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "089ef657-f9a5-4137-803c-3368d7f8c815",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
-              },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "8aeacaac-0b66-4a13-8cdd-c2401a64e62d",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-19.98464,-25.12635,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "b862de35-4a16-459e-811a-5f145706dd8a",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
-              },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            },
-            {
-              "__type": "Checkers.GamePiece",
-              "__guid": "b5d95e06-7580-471f-8f58-47cfcea26783",
-              "__enabled": true,
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "901df34b-17de-4949-8cb3-fc0de4609015",
-          "__version": 1,
-          "Flags": 0,
-          "Name": "checkerplayer1",
-          "Position": "-19.90575,-20.16433,33.58998",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkInterpolation": true,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "eb88e553-e383-403e-8623-fb80e3e7d350",
-              "__enabled": true,
-              "BodyGroups": 18446744073709551615,
-              "CreateAttachments": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/checkerplayer1.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
-              },
-              "RenderType": "On",
-              "Tint": "1,1,1,1"
-            },
-            {
-              "__type": "Checkers.GamePiece",
-              "__guid": "1efaf743-00e7-426d-8c55-7d5c45f46909",
-              "__enabled": true,
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null
-            }
-          ],
-          "Children": []
+              {
+                "Target": {
+                  "Type": "Component",
+                  "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
+                },
+                "Property": "LerpSpeed",
+                "Value": 5
+              }
+            ],
+            "MovedObjects": []
+          },
+          "__PrefabIdToInstanceId": {
+            "fffac654-ef5b-4578-86ff-30129ad09ca4": "1e6cd848-44d2-4dbc-9b2d-01a7d66f0a73",
+            "58be92b5-6764-4628-8251-d1dcf1b0c408": "ab778789-627c-4198-950b-6e960c6d2c1c",
+            "46804b44-2a2a-4789-a176-751ea9f8b9ba": "d19572e4-449a-4568-b31d-de8b19a57668",
+            "bef97727-57d3-426e-89d0-cf555e820e7b": "797cdd19-b33e-479a-8a1d-e8ebe1b43d8a"
+          }
         }
       ]
+    },
+    {
+      "__guid": "6e2eb525-992c-458e-9194-4885c701dfd6",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Game",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Checkers.CheckersGame",
+          "__guid": "64f6fde6-621b-4199-ae59-d2bc668148e8",
+          "__enabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {
@@ -2067,9 +1754,7 @@
     "baik.pokertable#79170",
     "jammie.checkerfloora#114184",
     "moman.checker_tiles02#20439",
-    "shadb.terryrobot#46425",
-    "speloprod.checkerbrown#15745",
-    "speloprod.checkerred#15744"
+    "shadb.terryrobot#46425"
   ],
   "__version": 3
 }

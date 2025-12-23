@@ -1,54 +1,105 @@
 ﻿using Sandbox;
-using Sandbox.Movement;
-using Sandbox.Physics;
+using System;
 
 namespace Checkers;
+
 public partial class Gridify : Component
 {
 	[Property] public Vector2 CellCount { get; set; } = new(8, 8);
 	[Property] public float HeightOffset { get; set; } = 0;
+	[Property] public float LerpSpeed { get; set; } = 5f;
 
-	protected override void OnStart()
-	{
-	}
-
+	public MeshComponent Mesh => GameObject.GetComponent<MeshComponent>()! ?? throw null!;
+	public float CellWidth => (Mesh.LocalBounds.Maxs.x - Mesh.LocalBounds.Mins.x) / CellCount.x;
+	public float CellHeight => (Mesh.LocalBounds.Maxs.y - Mesh.LocalBounds.Mins.y) / CellCount.y;
 	protected override void DrawGizmos()
 	{
+		DrawGrid();
+		SnapPieces();
+	}
 
-		var mesh = GameObject.Components.Get<MeshComponent>();
-
-		BBox bounds = mesh.LocalBounds;
-		Vector3 center = bounds.Center;
-
-		float width = bounds.Maxs.x - bounds.Mins.x;
-		float height = bounds.Maxs.y - bounds.Mins.y;
-
-		float cellWidth = width / CellCount.x;
-		float cellHeight = height / CellCount.y;
-
+	private void DrawGrid()
+	{
 		Gizmo.Draw.Color = Color.Orange;
 		Gizmo.Draw.LineThickness = 2f;
 
-		// Draw vertical lines
 		for (int i = 0; i <= CellCount.x; i++)
 		{
-			float x = bounds.Mins.x + (i * cellWidth);
-			Vector3 start = new Vector3(x, bounds.Mins.y, bounds.Maxs.z + HeightOffset);
-			Vector3 end = new Vector3(x, bounds.Maxs.y, bounds.Maxs.z + HeightOffset);
+			float x = Mesh.LocalBounds.Mins.x + i * CellWidth;
+			var start = new Vector3(x, Mesh.LocalBounds.Mins.y, Mesh.LocalBounds.Maxs.z + HeightOffset);
+			var end = new Vector3(x, Mesh.LocalBounds.Maxs.y, Mesh.LocalBounds.Maxs.z + HeightOffset);
 			Gizmo.Draw.Line(start, end);
 		}
 
-
-		// Draw horizontal lines
 		for (int i = 0; i <= CellCount.y; i++)
 		{
-			float y = bounds.Mins.y + (i * cellHeight);
-			Vector3 start = new Vector3(bounds.Mins.x, y, bounds.Maxs.z + HeightOffset);
-			Vector3 end = new Vector3(bounds.Maxs.x, y, bounds.Maxs.z + HeightOffset);
-			Log.Info((start, end));
-
+			float y = Mesh.LocalBounds.Mins.y + i * CellHeight;
+			var start = new Vector3(Mesh.LocalBounds.Mins.x, y, Mesh.LocalBounds.Maxs.z + HeightOffset);
+			var end = new Vector3(Mesh.LocalBounds.Maxs.x, y, Mesh.LocalBounds.Maxs.z + HeightOffset);
 			Gizmo.Draw.Line(start, end);
 		}
+	}
 
+	private void SnapPieces()
+	{
+		foreach (var piece in Scene.GetAllComponents<GamePiece>())
+		{
+			if (Scene.Editor.SelectedGameObject == piece.GameObject || piece.IsSelected)
+			{
+				continue;
+			}
+
+			SnapPiece(piece);
+		}
+	}
+
+	public void SnapPiece(GamePiece piece)
+	{
+		Vector3 gridLocalPos = GameObject.Transform.World.PointToLocal(piece.WorldPosition);
+		var cell = LocalToCell(gridLocalPos);
+		var targetGridLocal = GetCellCenter(cell);
+		var targetWorld = GameObject.Transform.Local.PointToWorld(targetGridLocal);
+
+		if (piece.WorldPosition.Distance(targetWorld) < 0.1f)
+		{
+			return;
+		}
+
+		float t = Math.Min(Time.Delta * LerpSpeed, 1f);
+		Vector3 newWorld = Vector3.Lerp(piece.WorldPosition, targetWorld, t);
+		piece.WorldPosition = newWorld;
+	}
+
+	Cell LocalToCell(Vector3 gridLocalPos)
+	{
+		float cellX = (gridLocalPos.x - Mesh.LocalBounds.Mins.x) / CellWidth;
+		float cellY = (gridLocalPos.y - Mesh.LocalBounds.Mins.y) / CellHeight;
+
+		cellX = cellX.Clamp(0, CellCount.x - 1);
+		cellY = cellY.Clamp(0, CellCount.y - 1);
+
+		return ((int)cellX, (int)cellY);
+	}
+
+	Vector3 GetCellCenter(Cell cell)
+	{
+		float centerX = Mesh.LocalBounds.Mins.x + (cell.X + 0.5f) * CellWidth;
+		float centerY = Mesh.LocalBounds.Mins.y + (cell.Y + 0.5f) * CellHeight;
+		float centerZ = Mesh.LocalBounds.Maxs.z + HeightOffset;
+
+		return new Vector3(centerX, centerY, centerZ);
+	}
+}
+
+internal record struct Cell(int X, int Y)
+{
+	public static implicit operator (int, int)(Cell value)
+	{
+		return (value.X, value.Y);
+	}
+
+	public static implicit operator Cell((int, int) value)
+	{
+		return new Cell(value.Item1, value.Item2);
 	}
 }

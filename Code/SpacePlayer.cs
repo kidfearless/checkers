@@ -1,4 +1,6 @@
 using Sandbox;
+using Sandbox.UI;
+using static Sandbox.VertexLayout;
 
 namespace Checkers;
 
@@ -10,13 +12,11 @@ public sealed class SpacePlayer : Component
 	[Property, RequireComponent] public Rigidbody Body { get; set; }
 	[Property, RequireComponent] public SphereCollider Collider { get; set; }
 
-	[Property, RequireComponent] public CameraComponent Camera { get; set; }
-
 	[Property] public float LinearDamping { get; set; } = 5f;
 	[Property] public float AngularDamping { get; set; } = 1f;
 	[Property] public float Radius { get; set; } = 4f;
 
-    protected override void OnAwake()
+	protected override void OnAwake()
 	{
 		Body.Gravity = false;
 		Body.LinearDamping = LinearDamping;
@@ -27,6 +27,10 @@ public sealed class SpacePlayer : Component
 	protected override void OnStart()
 	{
 		Mouse.Visibility = MouseVisibility.Visible;
+	}
+
+	protected override void DrawGizmos()
+	{
 	}
 
 	protected override void OnUpdate()
@@ -47,7 +51,26 @@ public sealed class SpacePlayer : Component
 			Mouse.Visibility = MouseVisibility.Visible;
 		}
 
-		Camera.WorldRotation = EyeAngles.ToRotation();
+		if (Input.Pressed("attack1"))
+		{
+			var camera = GetComponentInChildren<CameraComponent>();
+			var ray = camera.ScreenPixelToRay(Mouse.Position);
+
+			var tr = Scene.Trace.Ray(ray, 5000).WithTag("gamepiece").Run();
+
+			if(tr.Hit)
+			{
+				var gamePiece = tr.GameObject.GetComponent<GamePiece>();
+				gamePiece.SetSelected(true);
+			}
+
+			//Gizmo.Draw.Color = Color.Red;
+			//Gizmo.Draw.LineThickness = 8;
+			//Gizmo.Draw.SolidSphere(tr.EndPosition, 8);
+		}
+
+
+		GetComponentInChildren<CameraComponent>().WorldRotation = EyeAngles.ToRotation();
 	}
 
 	protected override void OnFixedUpdate()
@@ -69,3 +92,5 @@ public sealed class SpacePlayer : Component
 		Body.ApplyForce(wishDirection * MoveSpeed * Body.Mass);
 	}
 }
+
+
