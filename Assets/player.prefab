@@ -118,6 +118,17 @@
         "OnComponentStart": null,
         "OnComponentUpdate": null,
         "RightMouseAction": "Attack2"
+      },
+      {
+        "__type": "Checkers.ClickComponent",
+        "__guid": "0a76ee85-cd5d-485e-82a0-b50dbb4f8da4",
+        "__enabled": true,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null
       }
     ],
     "Children": [
