@@ -10,7 +10,7 @@ public class CheckersGame : Component, Component.INetworkListener
 	public List<GamePiece> GamePieces { get; set; } = [];
 	public Gridify Gridify { get; set; }
 	public GamePiece[,] BoardPieces { get; set; }
-	[Property] public  GameObject PlayerPrefab { get; set; }
+	[Property] public GameObject PlayerPrefab { get; set; }
 
 	protected override void OnStart()
 	{
@@ -26,15 +26,6 @@ public class CheckersGame : Component, Component.INetworkListener
 
 		GamePieces = GameObject.GetComponentsInChildren<GamePiece>().ToList();
 		Gridify = Scene.GetComponentInChildren<Gridify>();
-
-		BoardPieces = new GamePiece[Gridify.CellCount.x, Gridify.CellCount.y];
-		
-		foreach(var piece in GamePieces)
-		{
-			var cell = Gridify.TryGetCellFromWorldPosition(piece.WorldPosition).Value;
-
-			BoardPieces[cell.X, cell.Y] = piece;
-		}
 	}
 
 	void INetworkListener.OnActive(Connection channel)
@@ -44,7 +35,7 @@ public class CheckersGame : Component, Component.INetworkListener
 		cloned.NetworkSpawn(channel);
 
 		var tags = Scene.FindAllWithTag("player2");
-		foreach(var tagged in tags)
+		foreach (var tagged in tags)
 		{
 			tagged.Network.AssignOwnership(channel);
 		}

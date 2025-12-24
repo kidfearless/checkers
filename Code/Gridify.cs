@@ -138,4 +138,40 @@ public record struct Cell(int X, int Y)
 	{
 		return new Cell(value.Item1, value.Item2);
 	}
+
+	public static implicit operator Vector2Int(Cell cell)
+	{
+		return new Vector2Int(cell.X, cell.Y);
+	}
+
+	public static Cell operator-(Cell left, Cell right)
+	{
+		return (left.X - right.X, left.Y - right.Y);
+	}
+
+	public static Cell operator+(Cell left, Cell right)
+	{
+		return (left.X + right.X, left.Y + right.Y);
+	}
+
+	public static Cell operator/(Cell left, int right)
+	{
+		return (left.X / right, left.Y / right);
+	}
+
+	public readonly int DistanceTo(in Cell other)
+	{
+		var x = this.X - other.X;
+		var y = this.Y - other.Y;
+		var distance = x * x + y * y;
+		return distance;
+	}
+
+	public readonly int AngleTo(in Cell other)
+	{
+		Cell normalized = (other.X - this.X, other.Y - this.Y);
+		return (int)Math.Round(Math.Atan2(normalized.Y, normalized.X) * (180 / Math.PI));
+	}
+
+
 }
