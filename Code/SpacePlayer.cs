@@ -94,4 +94,5 @@ public sealed class SpacePlayer : Component
 
 		Body.ApplyForce(wishDirection * MoveSpeed * Body.Mass);
 	}
+
 }

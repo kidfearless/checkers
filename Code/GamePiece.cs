@@ -6,14 +6,15 @@ namespace Checkers
 {
 	public class GamePiece : Component
 	{
-		[Property] public bool IsSelected { get; set => field = value && IsSelectable; }
-		[Property] public bool IsHovered { get; set; }
+		private bool _isSelected;
+		[Property, Sync] public bool IsSelected { get => _isSelected; set => _isSelected = value && IsSelectable; }
+		[Property, Sync] public bool IsHovered { get; set; }
 		[Property] public float LerpSpeed { get; set; } = 10f;
 		[Property] public float LiftHeight { get; set; } = 2f;
 		[Property] public float HoverHeight { get; set; } = 1f;
 		[Property] public bool IsSelectable { get; set; } = true;
 
-		public bool IsMoving { get; set; }
+		[Property, Sync] public bool IsMoving { get; set; }
 		private float _heightOffset;
 
 		protected override void OnStart()
