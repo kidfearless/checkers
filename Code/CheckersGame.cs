@@ -54,12 +54,7 @@ public class CheckersGame : Component, Component.INetworkListener
 		cloned.GetComponentInChildren<SpacePlayer>().EyeAngles = spawn.WorldRotation;
 		cloned.NetworkSpawn(channel);
 
-		//var tags = Scene.FindAllWithTag("player2");
-		//foreach (var tagged in tags)
-		//{
-		//	tagged.Network.AssignOwnership(channel);
-		//}
-	}
+											}
 
 	void INetworkListener.OnDisconnected(Connection channel)
 	{
@@ -124,8 +119,7 @@ public class CheckersGame : Component, Component.INetworkListener
 			return;
 		}
 
-		// valid distances 2 = 1 space, 8 = 2 spaces
-		const int OneSpace = 2;
+				const int OneSpace = 2;
 		const int TwoSpaces = 8;
 		if (distance == TwoSpaces)
 		{

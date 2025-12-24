@@ -15,8 +15,7 @@ public partial class Gridify : Component
 	protected override void DrawGizmos()
 	{
 		DrawGrid();
-		//SnapPieces();
-
+		
 	}
 
 	protected override void OnFixedUpdate()

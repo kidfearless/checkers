@@ -108,10 +108,7 @@ namespace Checkers
 			WorldRotation = startRot;
 		}
 
-		/// <summary>
-		/// Animates the piece flipping into the air and falling through the board.
-		/// </summary>
-		public async Task Die()
+								public async Task Die()
 		{
 			if (IsMoving)
 			{
@@ -130,18 +127,14 @@ namespace Checkers
 				float t = (Time.Now - startTime) / KillTime;
 				t = Math.Clamp(t, 0f, 1f);
 
-				// Vertical movement: Quadratic jump + linear fall
-				// Resulting in Z starting at 0 and ending at -20
-				float verticalOffset = (MathF.Sin(t * MathF.PI) * JumpHeight) - (t * TargetDepth);
+												float verticalOffset = (MathF.Sin(t * MathF.PI) * JumpHeight) - (t * TargetDepth);
 				WorldPosition = startPos + Vector3.Up * verticalOffset;
 
-				// Flip rotation: Rotate 360 degrees on the Pitch axis
-				WorldRotation = startRot * Rotation.FromPitch(t * RotationScale * 360f);
+								WorldRotation = startRot * Rotation.FromPitch(t * RotationScale * 360f);
 
 				await Task.Frame();
 			}
 			IsMoving = false;
-			//GameObject.Destroy();
-		}
+					}
 	}
 }
