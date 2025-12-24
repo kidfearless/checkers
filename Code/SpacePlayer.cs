@@ -73,7 +73,8 @@ public sealed class SpacePlayer : Component
 
 	protected override void OnFixedUpdate()
 	{
-		if (IsProxy)		{
+		if (IsProxy)
+		{
 			return;
 		}
 

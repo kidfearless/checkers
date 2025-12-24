@@ -108,7 +108,7 @@ namespace Checkers
 			WorldRotation = startRot;
 		}
 
-								public async Task Die()
+		public async Task Die()
 		{
 			if (IsMoving)
 			{
@@ -127,14 +127,14 @@ namespace Checkers
 				float t = (Time.Now - startTime) / KillTime;
 				t = Math.Clamp(t, 0f, 1f);
 
-												float verticalOffset = (MathF.Sin(t * MathF.PI) * JumpHeight) - (t * TargetDepth);
+				float verticalOffset = (MathF.Sin(t * MathF.PI) * JumpHeight) - (t * TargetDepth);
 				WorldPosition = startPos + Vector3.Up * verticalOffset;
 
-								WorldRotation = startRot * Rotation.FromPitch(t * RotationScale * 360f);
+				WorldRotation = startRot * Rotation.FromPitch(t * RotationScale * 360f);
 
 				await Task.Frame();
 			}
 			IsMoving = false;
-					}
+		}
 	}
 }

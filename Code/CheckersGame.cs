@@ -54,7 +54,7 @@ public class CheckersGame : Component, Component.INetworkListener
 		cloned.GetComponentInChildren<SpacePlayer>().EyeAngles = spawn.WorldRotation;
 		cloned.NetworkSpawn(channel);
 
-											}
+	}
 
 	void INetworkListener.OnDisconnected(Connection channel)
 	{
@@ -91,7 +91,7 @@ public class CheckersGame : Component, Component.INetworkListener
 	[Rpc.Host]
 	public void HandleClick(Vector3 targetLocation)
 	{
-		if (Rpc.CallerId != CurrentPlayersTurn )
+		if (Rpc.CallerId != CurrentPlayersTurn)
 		{
 			Log.Info($"Early Return: Select Piece: not current players turn: {Rpc.CallerId}");
 
@@ -119,7 +119,7 @@ public class CheckersGame : Component, Component.INetworkListener
 			return;
 		}
 
-				const int OneSpace = 2;
+		const int OneSpace = 2;
 		const int TwoSpaces = 8;
 		if (distance == TwoSpaces)
 		{
@@ -189,7 +189,7 @@ public class CheckersGame : Component, Component.INetworkListener
 	[Rpc.Host]
 	public void SetHovered(GamePiece currentPiece, bool hovered = true)
 	{
-		if(!OwnsEntity(currentPiece.GameObject))
+		if (!OwnsEntity(currentPiece.GameObject))
 		{
 			return;
 		}

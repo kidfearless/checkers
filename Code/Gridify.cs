@@ -15,7 +15,7 @@ public partial class Gridify : Component
 	protected override void DrawGizmos()
 	{
 		DrawGrid();
-		
+
 	}
 
 	protected override void OnFixedUpdate()
@@ -145,17 +145,17 @@ public record struct Cell(int X, int Y)
 		return new Vector2Int(cell.X, cell.Y);
 	}
 
-	public static Cell operator-(Cell left, Cell right)
+	public static Cell operator -(Cell left, Cell right)
 	{
 		return (left.X - right.X, left.Y - right.Y);
 	}
 
-	public static Cell operator+(Cell left, Cell right)
+	public static Cell operator +(Cell left, Cell right)
 	{
 		return (left.X + right.X, left.Y + right.Y);
 	}
 
-	public static Cell operator/(Cell left, int right)
+	public static Cell operator /(Cell left, int right)
 	{
 		return (left.X / right, left.Y / right);
 	}
