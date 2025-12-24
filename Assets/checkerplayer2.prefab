@@ -47,8 +47,11 @@
         "__enabled": true,
         "HoverHeight": 1,
         "IsHovered": false,
+        "IsMoving": false,
         "IsSelectable": true,
         "IsSelected": false,
+        "JumpHeight": 30,
+        "KillTime": 1,
         "LerpSpeed": 10,
         "LiftHeight": 2,
         "OnComponentDestroy": null,
@@ -56,7 +59,9 @@
         "OnComponentEnabled": null,
         "OnComponentFixedUpdate": null,
         "OnComponentStart": null,
-        "OnComponentUpdate": null
+        "OnComponentUpdate": null,
+        "RotationScale": 1,
+        "TargetDepth": 10
       },
       {
         "__type": "Sandbox.BoxCollider",

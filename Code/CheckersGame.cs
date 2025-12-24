@@ -47,7 +47,8 @@ public class CheckersGame : Component, Component.INetworkListener
 
 		Log.Info($"activaing {channel.Id} - {channel.Name} - {channel.SteamId}");
 		var cloned = PlayerPrefab.Clone();
-		var spawn = SpawnPoints[PlayerIndex];
+		var index = Connections.IndexOf(channel.Id);
+		var spawn = SpawnPoints[index];
 		cloned.WorldPosition = spawn.WorldPosition;
 		cloned.WorldRotation = spawn.WorldRotation;
 		cloned.GetComponentInChildren<SpacePlayer>().EyeAngles = spawn.WorldRotation;
@@ -174,10 +175,11 @@ public class CheckersGame : Component, Component.INetworkListener
 			return;
 		}
 
-		var matchingCell = Grid.TryGetCellFromWorldPosition(gamePiece.WorldPosition).Value;
+		var matchingCell = Grid.TryGetCellFromWorldPosition(gamePiece.WorldPosition)!.Value;
 
 		if (matchingCell == midCell)
 		{
+			_ = gamePiece.Die();
 			var newPos = Grid.GetCellCenterGlobal(targetCell);
 			_ = SelectedPiece.LerpTo(newPos);
 		}

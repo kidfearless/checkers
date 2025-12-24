@@ -355,14 +355,6 @@
                     },
                     "Property": "Position",
                     "Value": "13.59676,-25.16338,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -389,14 +381,6 @@
                     },
                     "Property": "Position",
                     "Value": "13.59676,-15.51951,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -423,14 +407,6 @@
                     },
                     "Property": "Position",
                     "Value": "8.804568,-20.34145,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -457,14 +433,6 @@
                     },
                     "Property": "Position",
                     "Value": "4.012373,-25.16338,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -491,14 +459,6 @@
                     },
                     "Property": "Position",
                     "Value": "4.012373,-15.51951,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -525,14 +485,6 @@
                     },
                     "Property": "Position",
                     "Value": "-0.7798239,-20.34145,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -559,14 +511,6 @@
                     },
                     "Property": "Position",
                     "Value": "-5.572019,-25.16338,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -593,14 +537,6 @@
                     },
                     "Property": "Position",
                     "Value": "-5.572019,-15.51951,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -627,14 +563,6 @@
                     },
                     "Property": "Position",
                     "Value": "-10.36422,-20.34145,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -661,14 +589,6 @@
                     },
                     "Property": "Position",
                     "Value": "-15.15641,-25.16338,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -695,14 +615,6 @@
                     },
                     "Property": "Position",
                     "Value": "-15.15641,-15.51951,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -729,14 +641,6 @@
                     },
                     "Property": "Position",
                     "Value": "-19.94861,-20.34145,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -790,14 +694,6 @@
                     },
                     "Property": "Position",
                     "Value": "-19.94861,-1.053716,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -832,14 +728,6 @@
                     },
                     "Property": "Position",
                     "Value": "-10.36422,-1.053716,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -874,14 +762,6 @@
                     },
                     "Property": "Position",
                     "Value": "-0.7798239,-1.053716,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -916,14 +796,6 @@
                     },
                     "Property": "Position",
                     "Value": "8.804568,-1.053716,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -958,14 +830,6 @@
                     },
                     "Property": "Position",
                     "Value": "-19.94861,8.590152,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -1000,14 +864,6 @@
                     },
                     "Property": "Position",
                     "Value": "-10.36422,8.590152,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -1042,14 +898,6 @@
                     },
                     "Property": "Position",
                     "Value": "-0.7798239,8.590152,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -1084,14 +932,6 @@
                     },
                     "Property": "Position",
                     "Value": "8.804568,8.590152,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -1126,14 +966,6 @@
                     },
                     "Property": "Position",
                     "Value": "-15.15641,3.76822,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -1168,14 +1000,6 @@
                     },
                     "Property": "Position",
                     "Value": "-5.572019,3.76822,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -1210,14 +1034,6 @@
                     },
                     "Property": "Position",
                     "Value": "4.012373,3.76822,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -1252,14 +1068,6 @@
                     },
                     "Property": "Position",
                     "Value": "13.59676,3.76822,57.38631"
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   }
                 ],
                 "MovedObjects": []
@@ -1327,14 +1135,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -1379,14 +1179,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -1443,14 +1235,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -1495,14 +1279,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -1559,14 +1335,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -1611,14 +1379,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -1675,14 +1435,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -1727,14 +1479,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -1791,14 +1535,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -1843,14 +1579,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -1907,14 +1635,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -1959,14 +1679,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2023,14 +1735,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -2075,14 +1779,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2139,14 +1835,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -2191,14 +1879,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2255,14 +1935,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -2307,14 +1979,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2371,14 +2035,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -2423,14 +2079,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2487,14 +2135,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -2539,14 +2179,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2603,14 +2235,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -2655,14 +2279,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2719,14 +2335,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -2771,14 +2379,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2835,14 +2435,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -2887,14 +2479,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -2951,14 +2535,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -3003,14 +2579,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
@@ -3067,14 +2635,6 @@
                       "Type": "Component",
                       "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
                     },
-                    "Property": "IsMoving",
-                    "Value": false
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
                     "Property": "LiftHeight",
                     "Value": 0
                   }
@@ -3119,14 +2679,6 @@
                     },
                     "Property": "HoverHeight",
                     "Value": 0
-                  },
-                  {
-                    "Target": {
-                      "Type": "Component",
-                      "IdValue": "46804b44-2a2a-4789-a176-751ea9f8b9ba"
-                    },
-                    "Property": "IsMoving",
-                    "Value": false
                   },
                   {
                     "Target": {
